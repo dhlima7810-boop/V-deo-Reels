@@ -1,0 +1,14 @@
+[
+ {"id":"s1","text":"Um avião desses pesa quatrocentas toneladas, tipo oitenta elefantes. E mesmo assim, ele voa.","hl":["toneladas","elefantes","voa"]},
+ {"id":"s2","text":"O segredo não tá no motor. Tá na asa.","hl":["asa"]},
+ {"id":"s3","text":"Corta a asa no meio: ela é curvada em cima e reta embaixo. Esse formato se chama aerofólio.","hl":["curvada","reta","aerofólio"]},
+ {"id":"s4","text":"Por cima, o ar corre mais rápido e aperta menos.","hl":["rápido","menos"]},
+ {"id":"s5","text":"Por baixo, ele vai devagar e empurra mais.","hl":["devagar","mais"]},
+ {"id":"s6","text":"Essa diferença empurra a asa pra cima: é a sustentação.","hl":["sustentação"]},
+ {"id":"s7","text":"E a asa ainda joga ar pra baixo. Aí o ar joga o avião pra cima.","hl":["baixo","cima"]},
+ {"id":"s8","text":"Sabe quando você põe a mão pra fora do carro e inclina? O vento levanta seu braço. É isso.","hl":["mão","vento"]},
+ {"id":"s9","text":"Só que isso exige uns trezentos por hora. Por isso a pista é enorme.","hl":["trezentos","pista"]},
+ {"id":"s10","text":"Os motores nem levantam o avião. Só empurram pra frente.","hl":["frente"]},
+ {"id":"s11","text":"No pouso, os flaps abrem pra asa segurar o avião devagar.","hl":["flaps"]},
+ {"id":"s12","text":"Da próxima vez que voar, lembra: é o ar te carregando.","hl":["ar"]}
+]
