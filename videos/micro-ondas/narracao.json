@@ -1,0 +1,1007 @@
+{
+ "duration": 58.0,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Seu micro-ondas esquenta a comida sem fogo nenhum. Como assim?",
+   "start": 0.15,
+   "end": 4.026,
+   "words": [
+    {
+     "w": "Seu",
+     "start": 0.15,
+     "end": 0.314,
+     "hl": false
+    },
+    {
+     "w": "micro-ondas",
+     "start": 0.314,
+     "end": 0.971,
+     "hl": false
+    },
+    {
+     "w": "esquenta",
+     "start": 0.971,
+     "end": 1.464,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 1.464,
+     "end": 1.628,
+     "hl": false
+    },
+    {
+     "w": "comida",
+     "start": 1.628,
+     "end": 2.121,
+     "hl": false
+    },
+    {
+     "w": "sem",
+     "start": 2.121,
+     "end": 2.285,
+     "hl": false
+    },
+    {
+     "w": "fogo",
+     "start": 2.285,
+     "end": 2.614,
+     "hl": true
+    },
+    {
+     "w": "nenhum",
+     "start": 2.614,
+     "end": 3.156,
+     "hl": false
+    },
+    {
+     "w": "Como",
+     "start": 3.156,
+     "end": 3.484,
+     "hl": false
+    },
+    {
+     "w": "assim",
+     "start": 3.484,
+     "end": 4.026,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Aqui atrás tem uma peça chamada magnetron.",
+   "start": 4.626,
+   "end": 7.332,
+   "words": [
+    {
+     "w": "Aqui",
+     "start": 4.626,
+     "end": 4.958,
+     "hl": false
+    },
+    {
+     "w": "atrás",
+     "start": 4.958,
+     "end": 5.29,
+     "hl": false
+    },
+    {
+     "w": "tem",
+     "start": 5.29,
+     "end": 5.456,
+     "hl": false
+    },
+    {
+     "w": "uma",
+     "start": 5.456,
+     "end": 5.788,
+     "hl": false
+    },
+    {
+     "w": "peça",
+     "start": 5.788,
+     "end": 6.12,
+     "hl": false
+    },
+    {
+     "w": "chamada",
+     "start": 6.12,
+     "end": 6.618,
+     "hl": false
+    },
+    {
+     "w": "magnetron",
+     "start": 6.618,
+     "end": 7.332,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "Ela dispara micro-ondas, que ficam quicando nas paredes de metal.",
+   "start": 7.932,
+   "end": 11.555,
+   "words": [
+    {
+     "w": "Ela",
+     "start": 7.932,
+     "end": 8.226,
+     "hl": false
+    },
+    {
+     "w": "dispara",
+     "start": 8.226,
+     "end": 8.668,
+     "hl": false
+    },
+    {
+     "w": "micro-ondas",
+     "start": 8.668,
+     "end": 9.449,
+     "hl": true
+    },
+    {
+     "w": "que",
+     "start": 9.449,
+     "end": 9.596,
+     "hl": false
+    },
+    {
+     "w": "ficam",
+     "start": 9.596,
+     "end": 9.891,
+     "hl": false
+    },
+    {
+     "w": "quicando",
+     "start": 9.891,
+     "end": 10.333,
+     "hl": false
+    },
+    {
+     "w": "nas",
+     "start": 10.333,
+     "end": 10.48,
+     "hl": false
+    },
+    {
+     "w": "paredes",
+     "start": 10.48,
+     "end": 10.922,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 10.922,
+     "end": 11.069,
+     "hl": false
+    },
+    {
+     "w": "metal",
+     "start": 11.069,
+     "end": 11.555,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "E dentro da comida tem uma coisa que elas amam: água.",
+   "start": 12.155,
+   "end": 15.686,
+   "words": [
+    {
+     "w": "E",
+     "start": 12.155,
+     "end": 12.318,
+     "hl": false
+    },
+    {
+     "w": "dentro",
+     "start": 12.318,
+     "end": 12.645,
+     "hl": false
+    },
+    {
+     "w": "da",
+     "start": 12.645,
+     "end": 12.809,
+     "hl": false
+    },
+    {
+     "w": "comida",
+     "start": 12.809,
+     "end": 13.299,
+     "hl": false
+    },
+    {
+     "w": "tem",
+     "start": 13.299,
+     "end": 13.463,
+     "hl": false
+    },
+    {
+     "w": "uma",
+     "start": 13.463,
+     "end": 13.79,
+     "hl": false
+    },
+    {
+     "w": "coisa",
+     "start": 13.79,
+     "end": 14.117,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "start": 14.117,
+     "end": 14.28,
+     "hl": false
+    },
+    {
+     "w": "elas",
+     "start": 14.28,
+     "end": 14.607,
+     "hl": false
+    },
+    {
+     "w": "amam",
+     "start": 14.607,
+     "end": 15.147,
+     "hl": false
+    },
+    {
+     "w": "água",
+     "start": 15.147,
+     "end": 15.686,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "Cada molécula de água é um ímã minúsculo, com um lado mais e um lado menos.",
+   "start": 16.286,
+   "end": 20.946,
+   "words": [
+    {
+     "w": "Cada",
+     "start": 16.286,
+     "end": 16.591,
+     "hl": false
+    },
+    {
+     "w": "molécula",
+     "start": 16.591,
+     "end": 17.2,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 17.2,
+     "end": 17.352,
+     "hl": false
+    },
+    {
+     "w": "água",
+     "start": 17.352,
+     "end": 17.657,
+     "hl": false
+    },
+    {
+     "w": "é",
+     "start": 17.657,
+     "end": 17.809,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 17.809,
+     "end": 17.961,
+     "hl": false
+    },
+    {
+     "w": "ímã",
+     "start": 17.961,
+     "end": 18.266,
+     "hl": true
+    },
+    {
+     "w": "minúsculo",
+     "start": 18.266,
+     "end": 19.073,
+     "hl": false
+    },
+    {
+     "w": "com",
+     "start": 19.073,
+     "end": 19.225,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 19.225,
+     "end": 19.377,
+     "hl": false
+    },
+    {
+     "w": "lado",
+     "start": 19.377,
+     "end": 19.682,
+     "hl": false
+    },
+    {
+     "w": "mais",
+     "start": 19.682,
+     "end": 19.834,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 19.834,
+     "end": 19.986,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 19.986,
+     "end": 20.139,
+     "hl": false
+    },
+    {
+     "w": "lado",
+     "start": 20.139,
+     "end": 20.443,
+     "hl": false
+    },
+    {
+     "w": "menos",
+     "start": 20.443,
+     "end": 20.946,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "A onda troca de lado bilhões de vezes por segundo, e as moléculas giram junto.",
+   "start": 21.546,
+   "end": 26.705,
+   "words": [
+    {
+     "w": "A",
+     "start": 21.546,
+     "end": 21.72,
+     "hl": false
+    },
+    {
+     "w": "onda",
+     "start": 21.72,
+     "end": 22.069,
+     "hl": false
+    },
+    {
+     "w": "troca",
+     "start": 22.069,
+     "end": 22.417,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 22.417,
+     "end": 22.591,
+     "hl": false
+    },
+    {
+     "w": "lado",
+     "start": 22.591,
+     "end": 22.94,
+     "hl": false
+    },
+    {
+     "w": "bilhões",
+     "start": 22.94,
+     "end": 23.289,
+     "hl": true
+    },
+    {
+     "w": "de",
+     "start": 23.289,
+     "end": 23.463,
+     "hl": false
+    },
+    {
+     "w": "vezes",
+     "start": 23.463,
+     "end": 23.812,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "start": 23.812,
+     "end": 23.986,
+     "hl": false
+    },
+    {
+     "w": "segundo",
+     "start": 23.986,
+     "end": 24.736,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 24.736,
+     "end": 24.91,
+     "hl": false
+    },
+    {
+     "w": "as",
+     "start": 24.91,
+     "end": 25.084,
+     "hl": false
+    },
+    {
+     "w": "moléculas",
+     "start": 25.084,
+     "end": 25.781,
+     "hl": false
+    },
+    {
+     "w": "giram",
+     "start": 25.781,
+     "end": 26.13,
+     "hl": true
+    },
+    {
+     "w": "junto",
+     "start": 26.13,
+     "end": 26.705,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "text": "Elas se esfregam umas nas outras, e essa agitação vira calor.",
+   "start": 27.305,
+   "end": 31.079,
+   "words": [
+    {
+     "w": "Elas",
+     "start": 27.305,
+     "end": 27.612,
+     "hl": false
+    },
+    {
+     "w": "se",
+     "start": 27.612,
+     "end": 27.766,
+     "hl": false
+    },
+    {
+     "w": "esfregam",
+     "start": 27.766,
+     "end": 28.226,
+     "hl": false
+    },
+    {
+     "w": "umas",
+     "start": 28.226,
+     "end": 28.533,
+     "hl": false
+    },
+    {
+     "w": "nas",
+     "start": 28.533,
+     "end": 28.686,
+     "hl": false
+    },
+    {
+     "w": "outras",
+     "start": 28.686,
+     "end": 29.192,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 29.192,
+     "end": 29.346,
+     "hl": false
+    },
+    {
+     "w": "essa",
+     "start": 29.346,
+     "end": 29.653,
+     "hl": false
+    },
+    {
+     "w": "agitação",
+     "start": 29.653,
+     "end": 30.266,
+     "hl": false
+    },
+    {
+     "w": "vira",
+     "start": 30.266,
+     "end": 30.573,
+     "hl": false
+    },
+    {
+     "w": "calor",
+     "start": 30.573,
+     "end": 31.079,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "Por isso o prato gira: tem pontos onde a onda é forte e pontos onde ela some.",
+   "start": 31.679,
+   "end": 36.188,
+   "words": [
+    {
+     "w": "Por",
+     "start": 31.679,
+     "end": 31.827,
+     "hl": false
+    },
+    {
+     "w": "isso",
+     "start": 31.827,
+     "end": 32.121,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 32.121,
+     "end": 32.269,
+     "hl": false
+    },
+    {
+     "w": "prato",
+     "start": 32.269,
+     "end": 32.564,
+     "hl": true
+    },
+    {
+     "w": "gira",
+     "start": 32.564,
+     "end": 33.05,
+     "hl": false
+    },
+    {
+     "w": "tem",
+     "start": 33.05,
+     "end": 33.197,
+     "hl": false
+    },
+    {
+     "w": "pontos",
+     "start": 33.197,
+     "end": 33.492,
+     "hl": false
+    },
+    {
+     "w": "onde",
+     "start": 33.492,
+     "end": 33.786,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 33.786,
+     "end": 33.934,
+     "hl": false
+    },
+    {
+     "w": "onda",
+     "start": 33.934,
+     "end": 34.228,
+     "hl": false
+    },
+    {
+     "w": "é",
+     "start": 34.228,
+     "end": 34.376,
+     "hl": false
+    },
+    {
+     "w": "forte",
+     "start": 34.376,
+     "end": 34.671,
+     "hl": true
+    },
+    {
+     "w": "e",
+     "start": 34.671,
+     "end": 34.818,
+     "hl": false
+    },
+    {
+     "w": "pontos",
+     "start": 34.818,
+     "end": 35.113,
+     "hl": false
+    },
+    {
+     "w": "onde",
+     "start": 35.113,
+     "end": 35.407,
+     "hl": false
+    },
+    {
+     "w": "ela",
+     "start": 35.407,
+     "end": 35.702,
+     "hl": false
+    },
+    {
+     "w": "some",
+     "start": 35.702,
+     "end": 36.188,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "A onda só entra uns centímetros, então o meio esquenta por último.",
+   "start": 36.788,
+   "end": 40.655,
+   "words": [
+    {
+     "w": "A",
+     "start": 36.788,
+     "end": 36.945,
+     "hl": false
+    },
+    {
+     "w": "onda",
+     "start": 36.945,
+     "end": 37.26,
+     "hl": false
+    },
+    {
+     "w": "só",
+     "start": 37.26,
+     "end": 37.417,
+     "hl": false
+    },
+    {
+     "w": "entra",
+     "start": 37.417,
+     "end": 37.731,
+     "hl": false
+    },
+    {
+     "w": "uns",
+     "start": 37.731,
+     "end": 37.889,
+     "hl": false
+    },
+    {
+     "w": "centímetros",
+     "start": 37.889,
+     "end": 38.722,
+     "hl": true
+    },
+    {
+     "w": "então",
+     "start": 38.722,
+     "end": 39.036,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 39.036,
+     "end": 39.193,
+     "hl": false
+    },
+    {
+     "w": "meio",
+     "start": 39.193,
+     "end": 39.35,
+     "hl": true
+    },
+    {
+     "w": "esquenta",
+     "start": 39.35,
+     "end": 39.822,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "start": 39.822,
+     "end": 39.979,
+     "hl": false
+    },
+    {
+     "w": "último",
+     "start": 39.979,
+     "end": 40.655,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "E a porta tem uma telinha com furos menores que a onda.",
+   "start": 41.255,
+   "end": 44.427,
+   "words": [
+    {
+     "w": "E",
+     "start": 41.255,
+     "end": 41.404,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 41.404,
+     "end": 41.553,
+     "hl": false
+    },
+    {
+     "w": "porta",
+     "start": 41.553,
+     "end": 41.851,
+     "hl": false
+    },
+    {
+     "w": "tem",
+     "start": 41.851,
+     "end": 42.0,
+     "hl": false
+    },
+    {
+     "w": "uma",
+     "start": 42.0,
+     "end": 42.298,
+     "hl": false
+    },
+    {
+     "w": "telinha",
+     "start": 42.298,
+     "end": 42.744,
+     "hl": true
+    },
+    {
+     "w": "com",
+     "start": 42.744,
+     "end": 42.893,
+     "hl": false
+    },
+    {
+     "w": "furos",
+     "start": 42.893,
+     "end": 43.191,
+     "hl": true
+    },
+    {
+     "w": "menores",
+     "start": 43.191,
+     "end": 43.638,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "start": 43.638,
+     "end": 43.787,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 43.787,
+     "end": 43.936,
+     "hl": false
+    },
+    {
+     "w": "onda",
+     "start": 43.936,
+     "end": 44.427,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "text": "A luz passa, então você vê a comida, mas a onda fica presa lá dentro.",
+   "start": 45.027,
+   "end": 49.508,
+   "words": [
+    {
+     "w": "A",
+     "start": 45.027,
+     "end": 45.188,
+     "hl": false
+    },
+    {
+     "w": "luz",
+     "start": 45.188,
+     "end": 45.348,
+     "hl": true
+    },
+    {
+     "w": "passa",
+     "start": 45.348,
+     "end": 45.878,
+     "hl": false
+    },
+    {
+     "w": "então",
+     "start": 45.878,
+     "end": 46.199,
+     "hl": false
+    },
+    {
+     "w": "você",
+     "start": 46.199,
+     "end": 46.521,
+     "hl": false
+    },
+    {
+     "w": "vê",
+     "start": 46.521,
+     "end": 46.681,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 46.681,
+     "end": 46.842,
+     "hl": false
+    },
+    {
+     "w": "comida",
+     "start": 46.842,
+     "end": 47.532,
+     "hl": false
+    },
+    {
+     "w": "mas",
+     "start": 47.532,
+     "end": 47.693,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 47.693,
+     "end": 47.854,
+     "hl": false
+    },
+    {
+     "w": "onda",
+     "start": 47.854,
+     "end": 48.175,
+     "hl": false
+    },
+    {
+     "w": "fica",
+     "start": 48.175,
+     "end": 48.496,
+     "hl": false
+    },
+    {
+     "w": "presa",
+     "start": 48.496,
+     "end": 48.817,
+     "hl": true
+    },
+    {
+     "w": "lá",
+     "start": 48.817,
+     "end": 48.978,
+     "hl": false
+    },
+    {
+     "w": "dentro",
+     "start": 48.978,
+     "end": 49.508,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "text": "Ou seja: o micro-ondas não esquenta o prato. Ele faz a água da comida dançar.",
+   "start": 50.108,
+   "end": 55.456,
+   "words": [
+    {
+     "w": "Ou",
+     "start": 50.108,
+     "end": 50.281,
+     "hl": false
+    },
+    {
+     "w": "seja",
+     "start": 50.281,
+     "end": 50.852,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 50.852,
+     "end": 51.025,
+     "hl": false
+    },
+    {
+     "w": "micro-ondas",
+     "start": 51.025,
+     "end": 51.718,
+     "hl": false
+    },
+    {
+     "w": "não",
+     "start": 51.718,
+     "end": 51.891,
+     "hl": false
+    },
+    {
+     "w": "esquenta",
+     "start": 51.891,
+     "end": 52.41,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 52.41,
+     "end": 52.583,
+     "hl": false
+    },
+    {
+     "w": "prato",
+     "start": 52.583,
+     "end": 53.154,
+     "hl": false
+    },
+    {
+     "w": "Ele",
+     "start": 53.154,
+     "end": 53.5,
+     "hl": false
+    },
+    {
+     "w": "faz",
+     "start": 53.5,
+     "end": 53.674,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 53.674,
+     "end": 53.847,
+     "hl": false
+    },
+    {
+     "w": "água",
+     "start": 53.847,
+     "end": 54.193,
+     "hl": false
+    },
+    {
+     "w": "da",
+     "start": 54.193,
+     "end": 54.366,
+     "hl": false
+    },
+    {
+     "w": "comida",
+     "start": 54.366,
+     "end": 54.885,
+     "hl": false
+    },
+    {
+     "w": "dançar",
+     "start": 54.885,
+     "end": 55.456,
+     "hl": true
+    }
+   ]
+  }
+ ]
+}
