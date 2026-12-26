@@ -1,0 +1,14 @@
+[
+ {"id":"s1","text":"Seu micro-ondas esquenta a comida sem fogo nenhum. Como assim?","hl":["fogo"]},
+ {"id":"s2","text":"Aqui atrás tem uma peça chamada magnetron.","hl":["magnetron"]},
+ {"id":"s3","text":"Ela dispara micro-ondas, que ficam quicando nas paredes de metal.","hl":["micro-ondas","metal"]},
+ {"id":"s4","text":"E dentro da comida tem uma coisa que elas amam: água.","hl":["água"]},
+ {"id":"s5","text":"Cada molécula de água é um ímã minúsculo, com um lado mais e um lado menos.","hl":["ímã"]},
+ {"id":"s6","text":"A onda troca de lado bilhões de vezes por segundo, e as moléculas giram junto.","hl":["bilhões","giram"]},
+ {"id":"s7","text":"Elas se esfregam umas nas outras, e essa agitação vira calor.","hl":["calor"]},
+ {"id":"s8","text":"Por isso o prato gira: tem pontos onde a onda é forte e pontos onde ela some.","hl":["prato","forte"]},
+ {"id":"s9","text":"A onda só entra uns centímetros, então o meio esquenta por último.","hl":["centímetros","meio"]},
+ {"id":"s10","text":"E a porta tem uma telinha com furos menores que a onda.","hl":["telinha","furos"]},
+ {"id":"s11","text":"A luz passa, então você vê a comida, mas a onda fica presa lá dentro.","hl":["luz","presa"]},
+ {"id":"s12","text":"Ou seja: o micro-ondas não esquenta o prato. Ele faz a água da comida dançar.","hl":["dançar"]}
+]
