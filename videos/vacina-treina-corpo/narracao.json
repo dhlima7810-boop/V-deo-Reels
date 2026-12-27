@@ -1,0 +1,1005 @@
+{
+ "duration": 58.0,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Uma picadinha no braço, e começa um treinamento secreto dentro de você.",
+   "start": 0.205,
+   "end": 4.537,
+   "words": [
+    {
+     "w": "Uma",
+     "start": 0.205,
+     "end": 0.528,
+     "hl": false
+    },
+    {
+     "w": "picadinha",
+     "start": 0.528,
+     "end": 1.175,
+     "hl": false
+    },
+    {
+     "w": "no",
+     "start": 1.175,
+     "end": 1.337,
+     "hl": false
+    },
+    {
+     "w": "braço",
+     "start": 1.337,
+     "end": 1.789,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 1.789,
+     "end": 1.951,
+     "hl": false
+    },
+    {
+     "w": "começa",
+     "start": 1.951,
+     "end": 2.436,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 2.436,
+     "end": 2.597,
+     "hl": false
+    },
+    {
+     "w": "treinamento",
+     "start": 2.597,
+     "end": 3.244,
+     "hl": true
+    },
+    {
+     "w": "secreto",
+     "start": 3.244,
+     "end": 3.729,
+     "hl": false
+    },
+    {
+     "w": "dentro",
+     "start": 3.729,
+     "end": 4.052,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 4.052,
+     "end": 4.214,
+     "hl": false
+    },
+    {
+     "w": "você",
+     "start": 4.214,
+     "end": 4.537,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "A vacina é um boneco de treino: um pedaço do vírus, ou ele enfraquecido, que não te deixa doente.",
+   "start": 4.823,
+   "end": 10.638,
+   "words": [
+    {
+     "w": "A",
+     "start": 4.823,
+     "end": 4.971,
+     "hl": false
+    },
+    {
+     "w": "vacina",
+     "start": 4.971,
+     "end": 5.414,
+     "hl": false
+    },
+    {
+     "w": "é",
+     "start": 5.414,
+     "end": 5.562,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 5.562,
+     "end": 5.71,
+     "hl": false
+    },
+    {
+     "w": "boneco",
+     "start": 5.71,
+     "end": 6.154,
+     "hl": true
+    },
+    {
+     "w": "de",
+     "start": 6.154,
+     "end": 6.302,
+     "hl": false
+    },
+    {
+     "w": "treino",
+     "start": 6.302,
+     "end": 6.598,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 6.943,
+     "end": 7.099,
+     "hl": false
+    },
+    {
+     "w": "pedaço",
+     "start": 7.099,
+     "end": 7.569,
+     "hl": false
+    },
+    {
+     "w": "do",
+     "start": 7.569,
+     "end": 7.726,
+     "hl": false
+    },
+    {
+     "w": "vírus",
+     "start": 7.726,
+     "end": 8.164,
+     "hl": false
+    },
+    {
+     "w": "ou",
+     "start": 8.164,
+     "end": 8.321,
+     "hl": false
+    },
+    {
+     "w": "ele",
+     "start": 8.321,
+     "end": 8.634,
+     "hl": false
+    },
+    {
+     "w": "enfraquecido",
+     "start": 8.634,
+     "end": 9.542,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "start": 9.542,
+     "end": 9.699,
+     "hl": false
+    },
+    {
+     "w": "não",
+     "start": 9.699,
+     "end": 9.855,
+     "hl": false
+    },
+    {
+     "w": "te",
+     "start": 9.855,
+     "end": 10.012,
+     "hl": false
+    },
+    {
+     "w": "deixa",
+     "start": 10.012,
+     "end": 10.325,
+     "hl": false
+    },
+    {
+     "w": "doente",
+     "start": 10.325,
+     "end": 10.638,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "Ou só a receita pras suas células fazerem esse pedaço, como na vacina de RNA mensageiro.",
+   "start": 10.924,
+   "end": 16.156,
+   "words": [
+    {
+     "w": "Ou",
+     "start": 10.924,
+     "end": 11.088,
+     "hl": false
+    },
+    {
+     "w": "só",
+     "start": 11.088,
+     "end": 11.253,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 11.253,
+     "end": 11.417,
+     "hl": false
+    },
+    {
+     "w": "receita",
+     "start": 11.417,
+     "end": 11.911,
+     "hl": true
+    },
+    {
+     "w": "pras",
+     "start": 11.911,
+     "end": 12.075,
+     "hl": false
+    },
+    {
+     "w": "suas",
+     "start": 12.075,
+     "end": 12.24,
+     "hl": false
+    },
+    {
+     "w": "células",
+     "start": 12.24,
+     "end": 12.734,
+     "hl": false
+    },
+    {
+     "w": "fazerem",
+     "start": 12.734,
+     "end": 13.227,
+     "hl": false
+    },
+    {
+     "w": "esse",
+     "start": 13.227,
+     "end": 13.556,
+     "hl": false
+    },
+    {
+     "w": "pedaço",
+     "start": 13.556,
+     "end": 14.182,
+     "hl": false
+    },
+    {
+     "w": "como",
+     "start": 14.182,
+     "end": 14.511,
+     "hl": false
+    },
+    {
+     "w": "na",
+     "start": 14.511,
+     "end": 14.675,
+     "hl": false
+    },
+    {
+     "w": "vacina",
+     "start": 14.675,
+     "end": 15.169,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 15.169,
+     "end": 15.333,
+     "hl": false
+    },
+    {
+     "w": "RNA",
+     "start": 15.333,
+     "end": 15.498,
+     "hl": true
+    },
+    {
+     "w": "mensageiro",
+     "start": 15.498,
+     "end": 16.156,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "Sentinelas pegam esse pedaço e levam pro linfonodo, o quartel do corpo.",
+   "start": 16.447,
+   "end": 20.999,
+   "words": [
+    {
+     "w": "Sentinelas",
+     "start": 16.447,
+     "end": 17.152,
+     "hl": true
+    },
+    {
+     "w": "pegam",
+     "start": 17.152,
+     "end": 17.505,
+     "hl": false
+    },
+    {
+     "w": "esse",
+     "start": 17.505,
+     "end": 17.858,
+     "hl": false
+    },
+    {
+     "w": "pedaço",
+     "start": 17.858,
+     "end": 18.387,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 18.387,
+     "end": 18.564,
+     "hl": false
+    },
+    {
+     "w": "levam",
+     "start": 18.564,
+     "end": 18.917,
+     "hl": false
+    },
+    {
+     "w": "pro",
+     "start": 18.917,
+     "end": 19.093,
+     "hl": false
+    },
+    {
+     "w": "linfonodo",
+     "start": 19.093,
+     "end": 19.94,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 19.94,
+     "end": 20.116,
+     "hl": false
+    },
+    {
+     "w": "quartel",
+     "start": 20.116,
+     "end": 20.469,
+     "hl": true
+    },
+    {
+     "w": "do",
+     "start": 20.469,
+     "end": 20.646,
+     "hl": false
+    },
+    {
+     "w": "corpo",
+     "start": 20.646,
+     "end": 20.999,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "Lá, os linfócitos B estudam o formato e fabricam anticorpos, chaves que só encaixam nesse vírus.",
+   "start": 21.284,
+   "end": 28.027,
+   "words": [
+    {
+     "w": "Lá",
+     "start": 21.284,
+     "end": 21.635,
+     "hl": false
+    },
+    {
+     "w": "os",
+     "start": 21.635,
+     "end": 21.83,
+     "hl": false
+    },
+    {
+     "w": "linfócitos",
+     "start": 21.83,
+     "end": 22.609,
+     "hl": false
+    },
+    {
+     "w": "B",
+     "start": 22.609,
+     "end": 22.804,
+     "hl": false
+    },
+    {
+     "w": "estudam",
+     "start": 22.804,
+     "end": 23.389,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 23.389,
+     "end": 23.584,
+     "hl": false
+    },
+    {
+     "w": "formato",
+     "start": 23.584,
+     "end": 24.168,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 24.168,
+     "end": 24.363,
+     "hl": false
+    },
+    {
+     "w": "fabricam",
+     "start": 24.363,
+     "end": 24.948,
+     "hl": false
+    },
+    {
+     "w": "anticorpos",
+     "start": 24.948,
+     "end": 25.883,
+     "hl": true
+    },
+    {
+     "w": "chaves",
+     "start": 25.883,
+     "end": 26.273,
+     "hl": true
+    },
+    {
+     "w": "que",
+     "start": 26.273,
+     "end": 26.468,
+     "hl": false
+    },
+    {
+     "w": "só",
+     "start": 26.468,
+     "end": 26.662,
+     "hl": false
+    },
+    {
+     "w": "encaixam",
+     "start": 26.662,
+     "end": 27.247,
+     "hl": false
+    },
+    {
+     "w": "nesse",
+     "start": 27.247,
+     "end": 27.637,
+     "hl": false
+    },
+    {
+     "w": "vírus",
+     "start": 27.637,
+     "end": 28.027,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "Os linfócitos T aprendem a caçar células infectadas.",
+   "start": 28.312,
+   "end": 31.782,
+   "words": [
+    {
+     "w": "Os",
+     "start": 28.312,
+     "end": 28.495,
+     "hl": false
+    },
+    {
+     "w": "linfócitos",
+     "start": 28.495,
+     "end": 29.225,
+     "hl": false
+    },
+    {
+     "w": "T",
+     "start": 29.225,
+     "end": 29.408,
+     "hl": false
+    },
+    {
+     "w": "aprendem",
+     "start": 29.408,
+     "end": 29.956,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 29.956,
+     "end": 30.138,
+     "hl": false
+    },
+    {
+     "w": "caçar",
+     "start": 30.138,
+     "end": 30.504,
+     "hl": true
+    },
+    {
+     "w": "células",
+     "start": 30.504,
+     "end": 31.052,
+     "hl": false
+    },
+    {
+     "w": "infectadas",
+     "start": 31.052,
+     "end": 31.782,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "text": "Esse treino leva algumas semanas. Braço dolorido? É o quartel trabalhando.",
+   "start": 32.068,
+   "end": 36.482,
+   "words": [
+    {
+     "w": "Esse",
+     "start": 32.068,
+     "end": 32.364,
+     "hl": false
+    },
+    {
+     "w": "treino",
+     "start": 32.364,
+     "end": 32.661,
+     "hl": false
+    },
+    {
+     "w": "leva",
+     "start": 32.661,
+     "end": 32.958,
+     "hl": false
+    },
+    {
+     "w": "algumas",
+     "start": 32.958,
+     "end": 33.403,
+     "hl": false
+    },
+    {
+     "w": "semanas",
+     "start": 33.403,
+     "end": 33.848,
+     "hl": true
+    },
+    {
+     "w": "Braço",
+     "start": 34.183,
+     "end": 34.458,
+     "hl": false
+    },
+    {
+     "w": "dolorido",
+     "start": 34.458,
+     "end": 35.008,
+     "hl": false
+    },
+    {
+     "w": "É",
+     "start": 35.283,
+     "end": 35.432,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 35.432,
+     "end": 35.582,
+     "hl": false
+    },
+    {
+     "w": "quartel",
+     "start": 35.582,
+     "end": 35.882,
+     "hl": false
+    },
+    {
+     "w": "trabalhando",
+     "start": 35.882,
+     "end": 36.482,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "No fim, sobram células de memória, que guardam a cara do inimigo por anos.",
+   "start": 36.767,
+   "end": 41.36,
+   "words": [
+    {
+     "w": "No",
+     "start": 36.767,
+     "end": 36.94,
+     "hl": false
+    },
+    {
+     "w": "fim",
+     "start": 36.94,
+     "end": 37.25,
+     "hl": false
+    },
+    {
+     "w": "sobram",
+     "start": 37.25,
+     "end": 37.596,
+     "hl": false
+    },
+    {
+     "w": "células",
+     "start": 37.596,
+     "end": 38.114,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 38.114,
+     "end": 38.286,
+     "hl": false
+    },
+    {
+     "w": "memória",
+     "start": 38.286,
+     "end": 38.943,
+     "hl": true
+    },
+    {
+     "w": "que",
+     "start": 38.943,
+     "end": 39.115,
+     "hl": false
+    },
+    {
+     "w": "guardam",
+     "start": 39.115,
+     "end": 39.461,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 39.461,
+     "end": 39.633,
+     "hl": false
+    },
+    {
+     "w": "cara",
+     "start": 39.633,
+     "end": 39.979,
+     "hl": false
+    },
+    {
+     "w": "do",
+     "start": 39.979,
+     "end": 40.151,
+     "hl": false
+    },
+    {
+     "w": "inimigo",
+     "start": 40.151,
+     "end": 40.842,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "start": 40.842,
+     "end": 41.015,
+     "hl": false
+    },
+    {
+     "w": "anos",
+     "start": 41.015,
+     "end": 41.36,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "Se o vírus de verdade aparecer, seu corpo reconhece na hora e ataca muito mais rápido.",
+   "start": 41.65,
+   "end": 46.85,
+   "words": [
+    {
+     "w": "Se",
+     "start": 41.65,
+     "end": 41.809,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 41.809,
+     "end": 41.967,
+     "hl": false
+    },
+    {
+     "w": "vírus",
+     "start": 41.967,
+     "end": 42.284,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 42.284,
+     "end": 42.443,
+     "hl": false
+    },
+    {
+     "w": "verdade",
+     "start": 42.443,
+     "end": 42.918,
+     "hl": false
+    },
+    {
+     "w": "aparecer",
+     "start": 42.918,
+     "end": 43.679,
+     "hl": false
+    },
+    {
+     "w": "seu",
+     "start": 43.679,
+     "end": 43.838,
+     "hl": false
+    },
+    {
+     "w": "corpo",
+     "start": 43.838,
+     "end": 44.155,
+     "hl": false
+    },
+    {
+     "w": "reconhece",
+     "start": 44.155,
+     "end": 44.789,
+     "hl": false
+    },
+    {
+     "w": "na",
+     "start": 44.789,
+     "end": 44.948,
+     "hl": false
+    },
+    {
+     "w": "hora",
+     "start": 44.948,
+     "end": 45.265,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 45.265,
+     "end": 45.423,
+     "hl": false
+    },
+    {
+     "w": "ataca",
+     "start": 45.423,
+     "end": 45.899,
+     "hl": false
+    },
+    {
+     "w": "muito",
+     "start": 45.899,
+     "end": 46.216,
+     "hl": false
+    },
+    {
+     "w": "mais",
+     "start": 46.216,
+     "end": 46.374,
+     "hl": false
+    },
+    {
+     "w": "rápido",
+     "start": 46.374,
+     "end": 46.85,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "E com mais gente vacinada, o vírus nem consegue passar adiante.",
+   "start": 47.135,
+   "end": 50.749,
+   "words": [
+    {
+     "w": "E",
+     "start": 47.135,
+     "end": 47.301,
+     "hl": false
+    },
+    {
+     "w": "com",
+     "start": 47.301,
+     "end": 47.467,
+     "hl": false
+    },
+    {
+     "w": "mais",
+     "start": 47.467,
+     "end": 47.633,
+     "hl": false
+    },
+    {
+     "w": "gente",
+     "start": 47.633,
+     "end": 47.964,
+     "hl": false
+    },
+    {
+     "w": "vacinada",
+     "start": 47.964,
+     "end": 48.76,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 48.76,
+     "end": 48.926,
+     "hl": false
+    },
+    {
+     "w": "vírus",
+     "start": 48.926,
+     "end": 49.257,
+     "hl": false
+    },
+    {
+     "w": "nem",
+     "start": 49.257,
+     "end": 49.423,
+     "hl": false
+    },
+    {
+     "w": "consegue",
+     "start": 49.423,
+     "end": 49.92,
+     "hl": false
+    },
+    {
+     "w": "passar",
+     "start": 49.92,
+     "end": 50.252,
+     "hl": false
+    },
+    {
+     "w": "adiante",
+     "start": 50.252,
+     "end": 50.749,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "text": "Em cinquenta anos, as vacinas salvaram cento e cinquenta e quatro milhões de vidas. Seis por minuto.",
+   "start": 51.035,
+   "end": 57.3,
+   "words": [
+    {
+     "w": "Em",
+     "start": 51.035,
+     "end": 51.21,
+     "hl": false
+    },
+    {
+     "w": "cinquenta",
+     "start": 51.21,
+     "end": 51.736,
+     "hl": false
+    },
+    {
+     "w": "anos",
+     "start": 51.736,
+     "end": 52.227,
+     "hl": false
+    },
+    {
+     "w": "as",
+     "start": 52.227,
+     "end": 52.402,
+     "hl": false
+    },
+    {
+     "w": "vacinas",
+     "start": 52.402,
+     "end": 52.929,
+     "hl": false
+    },
+    {
+     "w": "salvaram",
+     "start": 52.929,
+     "end": 53.455,
+     "hl": false
+    },
+    {
+     "w": "cento",
+     "start": 53.455,
+     "end": 53.805,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 53.805,
+     "end": 53.981,
+     "hl": false
+    },
+    {
+     "w": "cinquenta",
+     "start": 53.981,
+     "end": 54.507,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 54.507,
+     "end": 54.682,
+     "hl": false
+    },
+    {
+     "w": "quatro",
+     "start": 54.682,
+     "end": 55.033,
+     "hl": false
+    },
+    {
+     "w": "milhões",
+     "start": 55.033,
+     "end": 55.384,
+     "hl": true
+    },
+    {
+     "w": "de",
+     "start": 55.384,
+     "end": 55.559,
+     "hl": false
+    },
+    {
+     "w": "vidas",
+     "start": 55.559,
+     "end": 55.91,
+     "hl": false
+    },
+    {
+     "w": "Seis",
+     "start": 56.16,
+     "end": 56.388,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "start": 56.388,
+     "end": 56.616,
+     "hl": false
+    },
+    {
+     "w": "minuto",
+     "start": 56.616,
+     "end": 57.3,
+     "hl": false
+    }
+   ]
+  }
+ ]
+}

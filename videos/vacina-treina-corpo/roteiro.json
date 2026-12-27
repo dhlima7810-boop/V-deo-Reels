@@ -1,0 +1,13 @@
+[
+ {"id":"s1","text":"Uma picadinha no braço, e começa um treinamento secreto dentro de você.","hl":["treinamento"]},
+ {"id":"s2","text":"A vacina é um boneco de treino: um pedaço do vírus, ou ele enfraquecido, que não te deixa doente.","hl":["boneco"]},
+ {"id":"s3","text":"Ou só a receita pras suas células fazerem esse pedaço, como na vacina de RNA mensageiro.","hl":["receita","RNA"]},
+ {"id":"s4","text":"Sentinelas pegam esse pedaço e levam pro linfonodo, o quartel do corpo.","hl":["sentinelas","quartel"]},
+ {"id":"s5","text":"Lá, os linfócitos B estudam o formato e fabricam anticorpos, chaves que só encaixam nesse vírus.","hl":["anticorpos","chaves"]},
+ {"id":"s6","text":"Os linfócitos T aprendem a caçar células infectadas.","hl":["caçar"]},
+ {"id":"s7","text":"Esse treino leva algumas semanas. Braço dolorido? É o quartel trabalhando.","hl":["semanas"]},
+ {"id":"s8","text":"No fim, sobram células de memória, que guardam a cara do inimigo por anos.","hl":["memória"]},
+ {"id":"s9","text":"Se o vírus de verdade aparecer, seu corpo reconhece na hora e ataca muito mais rápido.","hl":["rápido"]},
+ {"id":"s10","text":"E com mais gente vacinada, o vírus nem consegue passar adiante.","hl":["adiante"]},
+ {"id":"s11","text":"Em cinquenta anos, as vacinas salvaram cento e cinquenta e quatro milhões de vidas. Seis por minuto.","hl":["milhões"]}
+]
