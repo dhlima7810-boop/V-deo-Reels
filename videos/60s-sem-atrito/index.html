@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>60 segundos sem atrito</title>
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+body.ovl{background:transparent}
+body.ovl #c,body.ovl #labs,body.ovl #cap,body.ovl #flash{display:none}
+#c{position:absolute;inset:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0;pointer-events:none;font-family:'Inter','DejaVu Sans',sans-serif;overflow:hidden}
+#cap{position:absolute;left:0;right:0;top:1150px;text-align:center;font-weight:900;font-size:124px;line-height:1;color:#fff;
+  -webkit-text-stroke:16px #141414;paint-order:stroke fill;letter-spacing:-1px;text-shadow:0 10px 0 rgba(0,0,0,.35)}
+#cap span{display:inline-block}
+.lab{position:absolute;left:0;top:0;font-weight:900;font-size:60px;color:#FFD21F;-webkit-text-stroke:11px #1a1a1a;
+  paint-order:stroke fill;white-space:nowrap;letter-spacing:.5px}
+.lab.big{font-size:92px;-webkit-text-stroke:15px #1a1a1a}
+.lab.blue{color:#7fe3ff}
+.lab.red{color:#ff5a4a}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#timer{position:absolute;left:50%;top:150px;transform-origin:50% 0;display:flex;flex-direction:column;align-items:center}
+#tbox{background:rgba(14,14,18,.82);border:5px solid #2a2a33;border-radius:34px;padding:6px 34px 0 34px;display:flex;align-items:baseline;
+  box-shadow:0 14px 40px rgba(0,0,0,.45)}
+#tmain{font-weight:900;font-size:150px;line-height:1.08;color:#ff3b30;font-variant-numeric:tabular-nums;letter-spacing:-2px;
+  text-shadow:0 0 28px rgba(255,59,48,.75),0 0 6px rgba(255,120,100,.9)}
+#tdec{font-weight:900;font-size:70px;color:#ff3b30;opacity:.85;font-variant-numeric:tabular-nums;margin-left:6px;
+  text-shadow:0 0 18px rgba(255,59,48,.6)}
+#tlab{margin-top:14px;font-weight:900;font-size:40px;letter-spacing:9px;color:#fff;background:#ff3b30;border-radius:14px;padding:6px 20px 6px 29px;
+  box-shadow:0 8px 22px rgba(0,0,0,.35)}
+#tlab.back{background:#2fbf5b}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="ui"><div id="labs"></div><div id="cap"><span id="capw"></span></div>
+<div id="timer"><div id="tbox"><span id="tmain">1:00</span><span id="tdec">.0</span></div><div id="tlab">SEM ATRITO</div></div>
+<div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="./scene.js"></script>
+</body></html>

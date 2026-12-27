@@ -1,0 +1,13 @@
+[
+ {"id":"s1","text":"O atrito acabou de sumir do mundo. Por sessenta segundos.","hl":["atrito"]},
+ {"id":"s2","text":"Parado, você até fica em pé. Mas tenta andar: o pé empurra o chão pra trás e só escorrega.","hl":["escorrega"]},
+ {"id":"s3","text":"Caiu? Agora você desliza, e nada te freia.","hl":["desliza"]},
+ {"id":"s4","text":"Na rua, carro não freia nem faz curva. Segue reto, na velocidade que estava.","hl":["reto"]},
+ {"id":"s5","text":"Por quê? De perto, todo chão é cheio de montanhas minúsculas, e os átomos grudam uns nos outros. Isso é o atrito. E acabou.","hl":["montanhas","átomos"]},
+ {"id":"s6","text":"Seu cadarço se desamarra sozinho. Nó só segura por atrito.","hl":["cadarço"]},
+ {"id":"s7","text":"Prego e parafuso escorregam da parede. A placa da padaria despenca.","hl":["parafuso","despenca"]},
+ {"id":"s8","text":"Sua roupa é fio enroscado em fio. Sem atrito, ela começa a se desmanchar.","hl":["fio","desmanchar"]},
+ {"id":"s9","text":"E o violino fica mudo: o arco não consegue agarrar a corda.","hl":["mudo"]},
+ {"id":"s10","text":"Quer sair do lugar? Joga o tênis pra trás. Ele vai pra lá, e você vem pra cá. Devagarzinho.","hl":["tênis"]},
+ {"id":"s11","text":"Últimos segundos. Segura firme!","hl":["firme"]}
+]

@@ -1,0 +1,963 @@
+{
+"duration": 58.0,
+"lines": [
+{
+"id": "s1",
+"text": "O atrito acabou de sumir do mundo. Por sessenta segundos.",
+"start": 0.12,
+"end": 4.24,
+"words": [
+{
+"w": "O",
+"start": 0.12,
+"end": 0.28,
+"hl": false
+},
+{
+"w": "atrito",
+"start": 0.36,
+"end": 0.68,
+"hl": true
+},
+{
+"w": "acabou",
+"start": 0.72,
+"end": 1.08,
+"hl": false
+},
+{
+"w": "de",
+"start": 1.12,
+"end": 1.16,
+"hl": false
+},
+{
+"w": "sumir",
+"start": 1.24,
+"end": 1.64,
+"hl": false
+},
+{
+"w": "do",
+"start": 1.72,
+"end": 1.8,
+"hl": false
+},
+{
+"w": "mundo",
+"start": 1.88,
+"end": 2.28,
+"hl": false
+},
+{
+"w": "Por",
+"start": 2.6,
+"end": 2.76,
+"hl": false
+},
+{
+"w": "sessenta",
+"start": 2.84,
+"end": 3.32,
+"hl": false
+},
+{
+"w": "segundos",
+"start": 3.4,
+"end": 4.24,
+"hl": false
+}
+]
+},
+{
+"id": "s2",
+"text": "Parado, você até fica em pé. Mas tenta andar: o pé empurra o chão pra trás e só escorrega.",
+"start": 4.725,
+"end": 10.725,
+"words": [
+{
+"w": "Parado",
+"start": 4.725,
+"end": 5.285,
+"hl": false
+},
+{
+"w": "você",
+"start": 5.365,
+"end": 5.605,
+"hl": false
+},
+{
+"w": "até",
+"start": 5.725,
+"end": 5.885,
+"hl": false
+},
+{
+"w": "fica",
+"start": 5.925,
+"end": 6.085,
+"hl": false
+},
+{
+"w": "em",
+"start": 6.165,
+"end": 6.245,
+"hl": false
+},
+{
+"w": "pé",
+"start": 6.365,
+"end": 6.685,
+"hl": false
+},
+{
+"w": "Mas",
+"start": 6.885,
+"end": 7.045,
+"hl": false
+},
+{
+"w": "tenta",
+"start": 7.085,
+"end": 7.285,
+"hl": false
+},
+{
+"w": "andar",
+"start": 7.365,
+"end": 7.925,
+"hl": false
+},
+{
+"w": "o",
+"start": 7.965,
+"end": 8.005,
+"hl": false
+},
+{
+"w": "pé",
+"start": 8.165,
+"end": 8.325,
+"hl": false
+},
+{
+"w": "empurra",
+"start": 8.445,
+"end": 8.685,
+"hl": false
+},
+{
+"w": "o",
+"start": 8.725,
+"end": 8.765,
+"hl": false
+},
+{
+"w": "chão",
+"start": 8.805,
+"end": 8.965,
+"hl": false
+},
+{
+"w": "pra",
+"start": 9.045,
+"end": 9.125,
+"hl": false
+},
+{
+"w": "trás",
+"start": 9.205,
+"end": 9.605,
+"hl": false
+},
+{
+"w": "e",
+"start": 9.685,
+"end": 9.765,
+"hl": false
+},
+{
+"w": "só",
+"start": 9.925,
+"end": 10.045,
+"hl": false
+},
+{
+"w": "escorrega",
+"start": 10.085,
+"end": 10.725,
+"hl": true
+}
+]
+},
+{
+"id": "s3",
+"text": "Caiu? Agora você desliza, e nada te freia.",
+"start": 11.33,
+"end": 14.85,
+"words": [
+{
+"w": "Caiu",
+"start": 11.33,
+"end": 11.89,
+"hl": false
+},
+{
+"w": "Agora",
+"start": 12.05,
+"end": 12.37,
+"hl": false
+},
+{
+"w": "você",
+"start": 12.45,
+"end": 12.61,
+"hl": false
+},
+{
+"w": "desliza",
+"start": 12.73,
+"end": 13.25,
+"hl": true
+},
+{
+"w": "e",
+"start": 13.41,
+"end": 13.49,
+"hl": false
+},
+{
+"w": "nada",
+"start": 13.65,
+"end": 13.89,
+"hl": false
+},
+{
+"w": "te",
+"start": 13.97,
+"end": 14.05,
+"hl": false
+},
+{
+"w": "freia",
+"start": 14.13,
+"end": 14.85,
+"hl": false
+}
+]
+},
+{
+"id": "s4",
+"text": "Na rua, carro não freia nem faz curva. Segue reto, na velocidade que estava.",
+"start": 15.215,
+"end": 20.255,
+"words": [
+{
+"w": "Na",
+"start": 15.215,
+"end": 15.295,
+"hl": false
+},
+{
+"w": "rua",
+"start": 15.375,
+"end": 15.855,
+"hl": false
+},
+{
+"w": "carro",
+"start": 15.935,
+"end": 16.175,
+"hl": false
+},
+{
+"w": "não",
+"start": 16.255,
+"end": 16.415,
+"hl": false
+},
+{
+"w": "freia",
+"start": 16.535,
+"end": 16.815,
+"hl": false
+},
+{
+"w": "nem",
+"start": 16.895,
+"end": 17.055,
+"hl": false
+},
+{
+"w": "faz",
+"start": 17.135,
+"end": 17.295,
+"hl": false
+},
+{
+"w": "curva",
+"start": 17.375,
+"end": 18.015,
+"hl": false
+},
+{
+"w": "Segue",
+"start": 18.135,
+"end": 18.255,
+"hl": false
+},
+{
+"w": "reto",
+"start": 18.335,
+"end": 18.815,
+"hl": true
+},
+{
+"w": "na",
+"start": 18.855,
+"end": 18.895,
+"hl": false
+},
+{
+"w": "velocidade",
+"start": 18.975,
+"end": 19.535,
+"hl": false
+},
+{
+"w": "que",
+"start": 19.575,
+"end": 19.615,
+"hl": false
+},
+{
+"w": "estava",
+"start": 19.695,
+"end": 20.255,
+"hl": false
+}
+]
+},
+{
+"id": "s5",
+"text": "Por quê? De perto, todo chão é cheio de montanhas minúsculas, e os átomos grudam uns nos outros. Isso é o atrito. E acabou.",
+"start": 20.7,
+"end": 29.82,
+"words": [
+{
+"w": "Por",
+"start": 20.7,
+"end": 20.78,
+"hl": false
+},
+{
+"w": "quê",
+"start": 20.86,
+"end": 21.3,
+"hl": false
+},
+{
+"w": "De",
+"start": 21.5,
+"end": 21.58,
+"hl": false
+},
+{
+"w": "perto",
+"start": 21.74,
+"end": 22.3,
+"hl": false
+},
+{
+"w": "todo",
+"start": 22.46,
+"end": 22.62,
+"hl": false
+},
+{
+"w": "chão",
+"start": 22.7,
+"end": 22.94,
+"hl": false
+},
+{
+"w": "é",
+"start": 23.06,
+"end": 23.18,
+"hl": false
+},
+{
+"w": "cheio",
+"start": 23.26,
+"end": 23.5,
+"hl": false
+},
+{
+"w": "de",
+"start": 23.58,
+"end": 23.66,
+"hl": false
+},
+{
+"w": "montanhas",
+"start": 23.78,
+"end": 24.14,
+"hl": true
+},
+{
+"w": "minúsculas",
+"start": 24.22,
+"end": 25.02,
+"hl": false
+},
+{
+"w": "e",
+"start": 25.06,
+"end": 25.1,
+"hl": false
+},
+{
+"w": "os",
+"start": 25.18,
+"end": 25.26,
+"hl": false
+},
+{
+"w": "átomos",
+"start": 25.34,
+"end": 25.74,
+"hl": true
+},
+{
+"w": "grudam",
+"start": 25.82,
+"end": 26.22,
+"hl": false
+},
+{
+"w": "uns",
+"start": 26.34,
+"end": 26.46,
+"hl": false
+},
+{
+"w": "nos",
+"start": 26.54,
+"end": 26.62,
+"hl": false
+},
+{
+"w": "outros",
+"start": 26.7,
+"end": 27.42,
+"hl": false
+},
+{
+"w": "Isso",
+"start": 27.54,
+"end": 27.82,
+"hl": false
+},
+{
+"w": "é",
+"start": 27.9,
+"end": 27.98,
+"hl": false
+},
+{
+"w": "o",
+"start": 28.02,
+"end": 28.06,
+"hl": false
+},
+{
+"w": "atrito",
+"start": 28.18,
+"end": 28.94,
+"hl": false
+},
+{
+"w": "E",
+"start": 28.98,
+"end": 29.02,
+"hl": false
+},
+{
+"w": "acabou",
+"start": 29.1,
+"end": 29.82,
+"hl": false
+}
+]
+},
+{
+"id": "s6",
+"text": "Seu cadarço se desamarra sozinho. Nó só segura por atrito.",
+"start": 30.185,
+"end": 34.345,
+"words": [
+{
+"w": "Seu",
+"start": 30.185,
+"end": 30.305,
+"hl": false
+},
+{
+"w": "cadarço",
+"start": 30.345,
+"end": 30.825,
+"hl": true
+},
+{
+"w": "se",
+"start": 30.905,
+"end": 30.985,
+"hl": false
+},
+{
+"w": "desamarra",
+"start": 31.065,
+"end": 31.545,
+"hl": false
+},
+{
+"w": "sozinho",
+"start": 31.665,
+"end": 32.425,
+"hl": false
+},
+{
+"w": "Nó",
+"start": 32.465,
+"end": 32.745,
+"hl": false
+},
+{
+"w": "só",
+"start": 32.825,
+"end": 32.985,
+"hl": false
+},
+{
+"w": "segura",
+"start": 33.065,
+"end": 33.385,
+"hl": false
+},
+{
+"w": "por",
+"start": 33.465,
+"end": 33.545,
+"hl": false
+},
+{
+"w": "atrito",
+"start": 33.665,
+"end": 34.345,
+"hl": false
+}
+]
+},
+{
+"id": "s7",
+"text": "Prego e parafuso escorregam da parede. A placa da padaria despenca.",
+"start": 34.67,
+"end": 39.19,
+"words": [
+{
+"w": "Prego",
+"start": 34.67,
+"end": 34.95,
+"hl": false
+},
+{
+"w": "e",
+"start": 34.99,
+"end": 35.03,
+"hl": false
+},
+{
+"w": "parafuso",
+"start": 35.11,
+"end": 35.59,
+"hl": true
+},
+{
+"w": "escorregam",
+"start": 35.71,
+"end": 36.23,
+"hl": false
+},
+{
+"w": "da",
+"start": 36.31,
+"end": 36.39,
+"hl": false
+},
+{
+"w": "parede",
+"start": 36.51,
+"end": 37.11,
+"hl": false
+},
+{
+"w": "A",
+"start": 37.163,
+"end": 37.217,
+"hl": false
+},
+{
+"w": "placa",
+"start": 37.27,
+"end": 37.59,
+"hl": false
+},
+{
+"w": "da",
+"start": 37.63,
+"end": 37.67,
+"hl": false
+},
+{
+"w": "padaria",
+"start": 37.75,
+"end": 38.15,
+"hl": false
+},
+{
+"w": "despenca",
+"start": 38.23,
+"end": 39.19,
+"hl": true
+}
+]
+},
+{
+"id": "s8",
+"text": "Sua roupa é fio enroscado em fio. Sem atrito, ela começa a se desmanchar.",
+"start": 39.515,
+"end": 44.435,
+"words": [
+{
+"w": "Sua",
+"start": 39.515,
+"end": 39.715,
+"hl": false
+},
+{
+"w": "roupa",
+"start": 39.795,
+"end": 40.075,
+"hl": false
+},
+{
+"w": "é",
+"start": 40.115,
+"end": 40.275,
+"hl": false
+},
+{
+"w": "fio",
+"start": 40.355,
+"end": 40.515,
+"hl": true
+},
+{
+"w": "enroscado",
+"start": 40.595,
+"end": 41.155,
+"hl": false
+},
+{
+"w": "em",
+"start": 41.275,
+"end": 41.395,
+"hl": false
+},
+{
+"w": "fio",
+"start": 41.435,
+"end": 41.955,
+"hl": true
+},
+{
+"w": "Sem",
+"start": 42.035,
+"end": 42.115,
+"hl": false
+},
+{
+"w": "atrito",
+"start": 42.195,
+"end": 42.755,
+"hl": false
+},
+{
+"w": "ela",
+"start": 42.835,
+"end": 42.915,
+"hl": false
+},
+{
+"w": "começa",
+"start": 42.995,
+"end": 43.315,
+"hl": false
+},
+{
+"w": "a",
+"start": 43.355,
+"end": 43.395,
+"hl": false
+},
+{
+"w": "se",
+"start": 43.475,
+"end": 43.555,
+"hl": false
+},
+{
+"w": "desmanchar",
+"start": 43.635,
+"end": 44.435,
+"hl": true
+}
+]
+},
+{
+"id": "s9",
+"text": "E o violino fica mudo: o arco não consegue agarrar a corda.",
+"start": 44.747,
+"end": 48.72,
+"words": [
+{
+"w": "E",
+"start": 44.747,
+"end": 44.773,
+"hl": false
+},
+{
+"w": "o",
+"start": 44.8,
+"end": 44.84,
+"hl": false
+},
+{
+"w": "violino",
+"start": 44.88,
+"end": 45.36,
+"hl": false
+},
+{
+"w": "fica",
+"start": 45.4,
+"end": 45.6,
+"hl": false
+},
+{
+"w": "mudo",
+"start": 45.76,
+"end": 46.32,
+"hl": true
+},
+{
+"w": "o",
+"start": 46.4,
+"end": 46.48,
+"hl": false
+},
+{
+"w": "arco",
+"start": 46.56,
+"end": 46.88,
+"hl": false
+},
+{
+"w": "não",
+"start": 46.96,
+"end": 47.12,
+"hl": false
+},
+{
+"w": "consegue",
+"start": 47.24,
+"end": 47.6,
+"hl": false
+},
+{
+"w": "agarrar",
+"start": 47.64,
+"end": 47.92,
+"hl": false
+},
+{
+"w": "a",
+"start": 47.973,
+"end": 48.027,
+"hl": false
+},
+{
+"w": "corda",
+"start": 48.08,
+"end": 48.72,
+"hl": false
+}
+]
+},
+{
+"id": "s10",
+"text": "Quer sair do lugar? Joga o tênis pra trás. Ele vai pra lá, e você vem pra cá. Devagarzinho.",
+"start": 49.045,
+"end": 55.005,
+"words": [
+{
+"w": "Quer",
+"start": 49.045,
+"end": 49.165,
+"hl": false
+},
+{
+"w": "sair",
+"start": 49.245,
+"end": 49.405,
+"hl": false
+},
+{
+"w": "do",
+"start": 49.485,
+"end": 49.525,
+"hl": false
+},
+{
+"w": "lugar",
+"start": 49.565,
+"end": 50.205,
+"hl": false
+},
+{
+"w": "Joga",
+"start": 50.245,
+"end": 50.445,
+"hl": false
+},
+{
+"w": "o",
+"start": 50.485,
+"end": 50.525,
+"hl": false
+},
+{
+"w": "tênis",
+"start": 50.565,
+"end": 50.765,
+"hl": true
+},
+{
+"w": "pra",
+"start": 50.845,
+"end": 50.925,
+"hl": false
+},
+{
+"w": "trás",
+"start": 51.005,
+"end": 51.565,
+"hl": false
+},
+{
+"w": "Ele",
+"start": 51.645,
+"end": 51.725,
+"hl": false
+},
+{
+"w": "vai",
+"start": 51.778,
+"end": 51.885,
+"hl": false
+},
+{
+"w": "pra",
+"start": 51.965,
+"end": 52.045,
+"hl": false
+},
+{
+"w": "lá",
+"start": 52.165,
+"end": 52.445,
+"hl": false
+},
+{
+"w": "e",
+"start": 52.485,
+"end": 52.525,
+"hl": false
+},
+{
+"w": "você",
+"start": 52.605,
+"end": 52.845,
+"hl": false
+},
+{
+"w": "vem",
+"start": 52.925,
+"end": 53.005,
+"hl": false
+},
+{
+"w": "pra",
+"start": 53.085,
+"end": 53.165,
+"hl": false
+},
+{
+"w": "cá",
+"start": 53.245,
+"end": 53.565,
+"hl": false
+},
+{
+"w": "Devagarzinho",
+"start": 53.725,
+"end": 55.005,
+"hl": false
+}
+]
+},
+{
+"id": "s11",
+"text": "Últimos segundos. Segura firme!",
+"start": 55.33,
+"end": 57.53,
+"words": [
+{
+"w": "Últimos",
+"start": 55.33,
+"end": 55.69,
+"hl": false
+},
+{
+"w": "segundos",
+"start": 55.77,
+"end": 56.49,
+"hl": false
+},
+{
+"w": "Segura",
+"start": 56.57,
+"end": 56.81,
+"hl": false
+},
+{
+"w": "firme",
+"start": 56.89,
+"end": 57.53,
+"hl": true
+}
+]
+}
+]
+}
