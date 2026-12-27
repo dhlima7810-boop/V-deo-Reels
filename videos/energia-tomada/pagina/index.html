@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energia na tomada: vídeo pronto</title>
+<meta name="claude:search" content="Página de entrega de um vídeo explicativo vertical de 60 segundos sobre como a energia elétrica sai da hidrelétrica e chega na tomada de casa. Tem player, botão de baixar e o horário sugerido para postar. Visual noturno azul-elétrico com detalhes em amarelo.">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--card:#131d33;--ink:#fff;--mute:#b9c6e0;--acc:#ffd21f;--el:#5fd4ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+main{max-width:980px;margin:0 auto;padding:24px 16px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:start}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 12px;font-weight:800}
+h1 span{color:var(--acc)}
+p{margin:0 0 10px;color:var(--mute);max-width:62ch}
+.player{background:var(--card);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:12px}
+video{width:100%;aspect-ratio:9/16;background:#000;border-radius:12px;display:block}
+button{font:600 17px Rubik,sans-serif;min-height:48px;border:0;border-radius:12px;background:var(--acc);color:#141414;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button:disabled{opacity:.6}
+.st{min-height:1.4em;margin:0 4px;color:var(--mute);font-size:14px}
+.post{background:var(--card);border-left:6px solid var(--el);border-radius:12px;padding:14px 16px;margin:16px 0}
+.post b{color:#fff}
+ol{margin:8px 0 0;padding-left:20px;color:var(--mute)}
+small{color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<section>
+<h1>Como a energia chega <span>na sua tomada</span></h1>
+<p>60 segundos, com a voz do Roger, trilha própria (synth elétrico, 126 bpm) e efeitos que caem no tempo da música. Termina com a vinheta zuum.</p>
+<div class="post"><b>Onde e quando postar:</b> TikTok, segunda (28/12) às 19h, horário de Brasília. Se quiser, o mesmo vídeo vai no YouTube Shorts às 18h.</div>
+<p>O caminho que o vídeo mostra:</p>
+<ol>
+<li>Tomada do quarto: a câmera mergulha no furo</li>
+<li>Hidrelétrica: 56,8% da energia elétrica do Brasil vem da água</li>
+<li>Turbina e gerador: ímãs passando por bobinas de cobre</li>
+<li>Transformador: sobe pra até 500 mil volts</li>
+<li>Linha de transmissão: corrente baixa, menos perda</li>
+<li>Subestação e o cilindro do poste: 127 ou 220 volts</li>
+<li>Dentro do fio: a corrente troca de sentido 120 vezes por segundo</li>
+</ol>
+<p><small>Fonte do 56,8%: Balanço Energético Nacional 2025 (EPE/MME), ano-base 2024.</small></p>
+</section>
+<section class="player">
+<video controls playsinline preload="metadata" src="energia-tomada.mp4"></video>
+<button id="b0">Baixar vídeo</button>
+<p class="st" id="s0"></p>
+<small>Se o botão não funcionar, abra o menu do player (⋮) e escolha baixar.</small>
+</section>
+</main>
+<script>
+{
+let dl=null;
+window.claude?.use?.('downloads').then(d=>{dl=d}).catch(()=>{});
+const b=document.getElementById('b0'),s=document.getElementById('s0');
+b.addEventListener('click',async()=>{
+if(!dl){s.textContent='Download indisponível aqui. Use o menu ⋮ do player.';return}
+b.disabled=true;s.textContent='Preparando o arquivo…';
+try{const r=await fetch('energia-tomada.mp4');const blob=await r.blob();await dl.save({filename:'energia-tomada.mp4',data:blob});s.textContent='Pronto! Confira seus downloads.'}
+catch(err){s.textContent='Não deu pra baixar. Tenta de novo ou use o menu ⋮ do player.'}
+b.disabled=false;
+});
+}
+</script>
+</body>
+</html>

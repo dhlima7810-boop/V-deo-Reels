@@ -650,7 +650,7 @@ function setState(t) {
     } else { const u = P(t, T_CACH, DUR); setCam(LP(W3(40, 22, 300), W3(30, 34, 230), eio(u)), LP(W3(60, 34, 0), W3(70, 40, 10), eio(u)), 42); }
   }
   ringSp.visible = shot === 'represaA' && t < S('s3') + .2;
-  if (ringSp.visible) { const a = Wd('s2', 'metade') - .15; const k = pop(t, a, .45) * (1 - ei(P(t, S('s3') - .1, S('s3') + .2))); ringSp.scale.setScalar(Math.max(.001, k) * 95); ringTex.draw(eo(P(t, a, a + 1.4))); ringSp.position.set(-70, 160, -40); }
+  if (ringSp.visible) { const a = Wd('s2', 'metade') - .15; const k = pop(t, a, .45) * (1 - ei(P(t, S('s3') - .1, S('s3') + .2))); ringSp.scale.setScalar(Math.max(.001, k) * 95); ringTex.draw(eo(P(t, a, a + 1.4))); ringSp.position.set(-5, 160, -70); }
 
   if (sn === 'maquina') {
     const spin = (t - T_GIRA); RUN.rotation.y = -(spin * 1.2 + spin * spin * .35);
