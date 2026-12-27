@@ -467,7 +467,7 @@ function setState(t) {
       const rk = eio(P(t, t3 - .1, tc + .6)); rnaMesh.visible = rnaBases.visible = true; setRNA(t * 1.4, rk);
       ribos.forEach((r, i) => { r.scale.setScalar(1 + .5 * Math.max(0, Math.sin(t * 8 + i)) * P(t, tc, tc + .5)); });
       hostSpikes.forEach((s, i) => { const k2 = pop(t, tf + .15 + i * .09, .4); s.scale.setScalar(Math.max(k2, .001)); });
-      setCam(V(ox + lerp(6, 12, eio(u)), lerp(3, 2, u), lerp(19, 17, u)), V(ox + lerp(9, 15, eio(u)), .8, -1), 46);
+      setCam(V(ox + lerp(9.5, 12, eio(u)), lerp(3, 2, u), lerp(19, 17, u)), V(ox + lerp(13, 15, eio(u)), .8, -1), 46);
     }
   }
 
