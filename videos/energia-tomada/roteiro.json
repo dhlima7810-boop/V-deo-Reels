@@ -1,0 +1,13 @@
+[
+ {"id":"s1","text":"Você liga o carregador na tomada e a energia chega na hora. Mas ela veio de muito longe.","hl":["longe"]},
+ {"id":"s2","text":"Mais da metade da energia do Brasil nasce em hidrelétricas.","hl":["metade","hidrelétricas"]},
+ {"id":"s3","text":"A água da represa despenca e gira uma turbina gigante.","hl":["turbina"]},
+ {"id":"s4","text":"Ela gira um gerador: ímãs passando por bobinas de cobre fazem a eletricidade.","hl":["ímãs","cobre"]},
+ {"id":"s5","text":"Só que, pra viajar centenas de quilômetros, ela precisa de um truque.","hl":["quilômetros","truque"]},
+ {"id":"s6","text":"Um transformador sobe a tensão pra até quinhentos mil volts.","hl":["quinhentos","mil","volts"]},
+ {"id":"s7","text":"Tensão alta significa corrente baixa, e corrente baixa esquenta menos o fio. Assim se perde bem menos energia no caminho.","hl":["baixa","menos"]},
+ {"id":"s8","text":"Perto da cidade, uma subestação baixa a tensão.","hl":["subestação"]},
+ {"id":"s9","text":"E no poste da sua rua, aquele cilindro cinza baixa de novo, pra cento e vinte e sete ou duzentos e vinte volts.","hl":["poste","cilindro"]},
+ {"id":"s10","text":"E ela nem fica parada: a corrente muda de sentido cento e vinte vezes por segundo.","hl":["sentido","segundo"]},
+ {"id":"s11","text":"Ou seja: cada vez que você carrega o celular, tem uma cachoeira trabalhando pra você.","hl":["cachoeira"]}
+]

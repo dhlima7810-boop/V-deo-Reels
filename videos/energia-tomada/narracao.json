@@ -1,0 +1,1023 @@
+{
+ "duration": 58.0,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Você liga o carregador na tomada e a energia chega na hora. Mas ela veio de muito longe.",
+   "start": 0.15,
+   "end": 5.893,
+   "words": [
+    {
+     "w": "Você",
+     "start": 0.15,
+     "end": 0.482,
+     "hl": false
+    },
+    {
+     "w": "liga",
+     "start": 0.482,
+     "end": 0.814,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 0.814,
+     "end": 0.98,
+     "hl": false
+    },
+    {
+     "w": "carregador",
+     "start": 0.98,
+     "end": 1.644,
+     "hl": false
+    },
+    {
+     "w": "na",
+     "start": 1.644,
+     "end": 1.81,
+     "hl": false
+    },
+    {
+     "w": "tomada",
+     "start": 1.81,
+     "end": 2.308,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 2.308,
+     "end": 2.474,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 2.474,
+     "end": 2.64,
+     "hl": false
+    },
+    {
+     "w": "energia",
+     "start": 2.64,
+     "end": 3.138,
+     "hl": false
+    },
+    {
+     "w": "chega",
+     "start": 3.138,
+     "end": 3.47,
+     "hl": false
+    },
+    {
+     "w": "na",
+     "start": 3.47,
+     "end": 3.636,
+     "hl": false
+    },
+    {
+     "w": "hora",
+     "start": 3.636,
+     "end": 4.184,
+     "hl": false
+    },
+    {
+     "w": "Mas",
+     "start": 4.184,
+     "end": 4.35,
+     "hl": false
+    },
+    {
+     "w": "ela",
+     "start": 4.35,
+     "end": 4.682,
+     "hl": false
+    },
+    {
+     "w": "veio",
+     "start": 4.682,
+     "end": 4.848,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 4.848,
+     "end": 5.014,
+     "hl": false
+    },
+    {
+     "w": "muito",
+     "start": 5.014,
+     "end": 5.346,
+     "hl": false
+    },
+    {
+     "w": "longe",
+     "start": 5.346,
+     "end": 5.893,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Mais da metade da energia do Brasil nasce em hidrelétricas.",
+   "start": 6.343,
+   "end": 9.864,
+   "words": [
+    {
+     "w": "Mais",
+     "start": 6.343,
+     "end": 6.509,
+     "hl": false
+    },
+    {
+     "w": "da",
+     "start": 6.509,
+     "end": 6.674,
+     "hl": false
+    },
+    {
+     "w": "metade",
+     "start": 6.674,
+     "end": 7.17,
+     "hl": true
+    },
+    {
+     "w": "da",
+     "start": 7.17,
+     "end": 7.335,
+     "hl": false
+    },
+    {
+     "w": "energia",
+     "start": 7.335,
+     "end": 7.831,
+     "hl": false
+    },
+    {
+     "w": "do",
+     "start": 7.831,
+     "end": 7.996,
+     "hl": false
+    },
+    {
+     "w": "Brasil",
+     "start": 7.996,
+     "end": 8.327,
+     "hl": false
+    },
+    {
+     "w": "nasce",
+     "start": 8.327,
+     "end": 8.658,
+     "hl": false
+    },
+    {
+     "w": "em",
+     "start": 8.658,
+     "end": 8.823,
+     "hl": false
+    },
+    {
+     "w": "hidrelétricas",
+     "start": 8.823,
+     "end": 9.864,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "A água da represa despenca e gira uma turbina gigante.",
+   "start": 10.314,
+   "end": 13.831,
+   "words": [
+    {
+     "w": "A",
+     "start": 10.314,
+     "end": 10.472,
+     "hl": false
+    },
+    {
+     "w": "água",
+     "start": 10.472,
+     "end": 10.788,
+     "hl": false
+    },
+    {
+     "w": "da",
+     "start": 10.788,
+     "end": 10.945,
+     "hl": false
+    },
+    {
+     "w": "represa",
+     "start": 10.945,
+     "end": 11.418,
+     "hl": false
+    },
+    {
+     "w": "despenca",
+     "start": 11.418,
+     "end": 11.891,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 11.891,
+     "end": 12.049,
+     "hl": false
+    },
+    {
+     "w": "gira",
+     "start": 12.049,
+     "end": 12.365,
+     "hl": false
+    },
+    {
+     "w": "uma",
+     "start": 12.365,
+     "end": 12.68,
+     "hl": false
+    },
+    {
+     "w": "turbina",
+     "start": 12.68,
+     "end": 13.153,
+     "hl": true
+    },
+    {
+     "w": "gigante",
+     "start": 13.153,
+     "end": 13.831,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "Ela gira um gerador: ímãs passando por bobinas de cobre fazem a eletricidade.",
+   "start": 14.281,
+   "end": 19.095,
+   "words": [
+    {
+     "w": "Ela",
+     "start": 14.281,
+     "end": 14.586,
+     "hl": false
+    },
+    {
+     "w": "gira",
+     "start": 14.586,
+     "end": 14.891,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 14.891,
+     "end": 15.043,
+     "hl": false
+    },
+    {
+     "w": "gerador",
+     "start": 15.043,
+     "end": 15.698,
+     "hl": false
+    },
+    {
+     "w": "ímãs",
+     "start": 15.698,
+     "end": 16.003,
+     "hl": true
+    },
+    {
+     "w": "passando",
+     "start": 16.003,
+     "end": 16.46,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "start": 16.46,
+     "end": 16.612,
+     "hl": false
+    },
+    {
+     "w": "bobinas",
+     "start": 16.612,
+     "end": 17.069,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 17.069,
+     "end": 17.221,
+     "hl": false
+    },
+    {
+     "w": "cobre",
+     "start": 17.221,
+     "end": 17.526,
+     "hl": true
+    },
+    {
+     "w": "fazem",
+     "start": 17.526,
+     "end": 17.83,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 17.83,
+     "end": 17.983,
+     "hl": false
+    },
+    {
+     "w": "eletricidade",
+     "start": 17.983,
+     "end": 19.095,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "Só que, pra viajar centenas de quilômetros, ela precisa de um truque.",
+   "start": 19.545,
+   "end": 23.481,
+   "words": [
+    {
+     "w": "Só",
+     "start": 19.545,
+     "end": 19.697,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "start": 19.697,
+     "end": 20.046,
+     "hl": false
+    },
+    {
+     "w": "pra",
+     "start": 20.046,
+     "end": 20.198,
+     "hl": false
+    },
+    {
+     "w": "viajar",
+     "start": 20.198,
+     "end": 20.502,
+     "hl": false
+    },
+    {
+     "w": "centenas",
+     "start": 20.502,
+     "end": 20.958,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 20.958,
+     "end": 21.11,
+     "hl": false
+    },
+    {
+     "w": "quilômetros",
+     "start": 21.11,
+     "end": 21.916,
+     "hl": true
+    },
+    {
+     "w": "ela",
+     "start": 21.916,
+     "end": 22.22,
+     "hl": false
+    },
+    {
+     "w": "precisa",
+     "start": 22.22,
+     "end": 22.676,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 22.676,
+     "end": 22.828,
+     "hl": false
+    },
+    {
+     "w": "um",
+     "start": 22.828,
+     "end": 22.98,
+     "hl": false
+    },
+    {
+     "w": "truque",
+     "start": 22.98,
+     "end": 23.481,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "Um transformador sobe a tensão pra até quinhentos mil volts.",
+   "start": 23.931,
+   "end": 27.797,
+   "words": [
+    {
+     "w": "Um",
+     "start": 23.931,
+     "end": 24.132,
+     "hl": false
+    },
+    {
+     "w": "transformador",
+     "start": 24.132,
+     "end": 24.933,
+     "hl": false
+    },
+    {
+     "w": "sobe",
+     "start": 24.933,
+     "end": 25.333,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 25.333,
+     "end": 25.534,
+     "hl": false
+    },
+    {
+     "w": "tensão",
+     "start": 25.534,
+     "end": 25.934,
+     "hl": false
+    },
+    {
+     "w": "pra",
+     "start": 25.934,
+     "end": 26.135,
+     "hl": false
+    },
+    {
+     "w": "até",
+     "start": 26.135,
+     "end": 26.535,
+     "hl": false
+    },
+    {
+     "w": "quinhentos",
+     "start": 26.535,
+     "end": 27.136,
+     "hl": true
+    },
+    {
+     "w": "mil",
+     "start": 27.136,
+     "end": 27.336,
+     "hl": true
+    },
+    {
+     "w": "volts",
+     "start": 27.336,
+     "end": 27.797,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "text": "Tensão alta significa corrente baixa, e corrente baixa esquenta menos o fio. Assim se perde bem menos energia no caminho.",
+   "start": 28.247,
+   "end": 35.514,
+   "words": [
+    {
+     "w": "Tensão",
+     "start": 28.247,
+     "end": 28.571,
+     "hl": false
+    },
+    {
+     "w": "alta",
+     "start": 28.571,
+     "end": 28.894,
+     "hl": false
+    },
+    {
+     "w": "significa",
+     "start": 28.894,
+     "end": 29.542,
+     "hl": false
+    },
+    {
+     "w": "corrente",
+     "start": 29.542,
+     "end": 30.027,
+     "hl": false
+    },
+    {
+     "w": "baixa",
+     "start": 30.027,
+     "end": 30.562,
+     "hl": true
+    },
+    {
+     "w": "e",
+     "start": 30.562,
+     "end": 30.723,
+     "hl": false
+    },
+    {
+     "w": "corrente",
+     "start": 30.723,
+     "end": 31.209,
+     "hl": false
+    },
+    {
+     "w": "baixa",
+     "start": 31.209,
+     "end": 31.533,
+     "hl": true
+    },
+    {
+     "w": "esquenta",
+     "start": 31.533,
+     "end": 32.018,
+     "hl": false
+    },
+    {
+     "w": "menos",
+     "start": 32.018,
+     "end": 32.342,
+     "hl": true
+    },
+    {
+     "w": "o",
+     "start": 32.342,
+     "end": 32.504,
+     "hl": false
+    },
+    {
+     "w": "fio",
+     "start": 32.504,
+     "end": 32.876,
+     "hl": false
+    },
+    {
+     "w": "Assim",
+     "start": 32.876,
+     "end": 33.2,
+     "hl": false
+    },
+    {
+     "w": "se",
+     "start": 33.2,
+     "end": 33.362,
+     "hl": false
+    },
+    {
+     "w": "perde",
+     "start": 33.362,
+     "end": 33.685,
+     "hl": false
+    },
+    {
+     "w": "bem",
+     "start": 33.685,
+     "end": 33.847,
+     "hl": false
+    },
+    {
+     "w": "menos",
+     "start": 33.847,
+     "end": 34.171,
+     "hl": true
+    },
+    {
+     "w": "energia",
+     "start": 34.171,
+     "end": 34.657,
+     "hl": false
+    },
+    {
+     "w": "no",
+     "start": 34.657,
+     "end": 34.818,
+     "hl": false
+    },
+    {
+     "w": "caminho",
+     "start": 34.818,
+     "end": 35.514,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "Perto da cidade, uma subestação baixa a tensão.",
+   "start": 35.964,
+   "end": 38.937,
+   "words": [
+    {
+     "w": "Perto",
+     "start": 35.964,
+     "end": 36.268,
+     "hl": false
+    },
+    {
+     "w": "da",
+     "start": 36.268,
+     "end": 36.419,
+     "hl": false
+    },
+    {
+     "w": "cidade",
+     "start": 36.419,
+     "end": 37.072,
+     "hl": false
+    },
+    {
+     "w": "uma",
+     "start": 37.072,
+     "end": 37.375,
+     "hl": false
+    },
+    {
+     "w": "subestação",
+     "start": 37.375,
+     "end": 37.982,
+     "hl": true
+    },
+    {
+     "w": "baixa",
+     "start": 37.982,
+     "end": 38.285,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 38.285,
+     "end": 38.437,
+     "hl": false
+    },
+    {
+     "w": "tensão",
+     "start": 38.437,
+     "end": 38.937,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "E no poste da sua rua, aquele cilindro cinza baixa de novo, pra cento e vinte e sete ou duzentos e vinte volts.",
+   "start": 39.387,
+   "end": 45.714,
+   "words": [
+    {
+     "w": "E",
+     "start": 39.387,
+     "end": 39.542,
+     "hl": false
+    },
+    {
+     "w": "no",
+     "start": 39.542,
+     "end": 39.697,
+     "hl": false
+    },
+    {
+     "w": "poste",
+     "start": 39.697,
+     "end": 40.006,
+     "hl": true
+    },
+    {
+     "w": "da",
+     "start": 40.006,
+     "end": 40.161,
+     "hl": false
+    },
+    {
+     "w": "sua",
+     "start": 40.161,
+     "end": 40.315,
+     "hl": false
+    },
+    {
+     "w": "rua",
+     "start": 40.315,
+     "end": 40.671,
+     "hl": false
+    },
+    {
+     "w": "aquele",
+     "start": 40.671,
+     "end": 41.135,
+     "hl": false
+    },
+    {
+     "w": "cilindro",
+     "start": 41.135,
+     "end": 41.599,
+     "hl": true
+    },
+    {
+     "w": "cinza",
+     "start": 41.599,
+     "end": 41.909,
+     "hl": false
+    },
+    {
+     "w": "baixa",
+     "start": 41.909,
+     "end": 42.218,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 42.218,
+     "end": 42.373,
+     "hl": false
+    },
+    {
+     "w": "novo",
+     "start": 42.373,
+     "end": 42.883,
+     "hl": false
+    },
+    {
+     "w": "pra",
+     "start": 42.883,
+     "end": 43.038,
+     "hl": false
+    },
+    {
+     "w": "cento",
+     "start": 43.038,
+     "end": 43.347,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 43.347,
+     "end": 43.502,
+     "hl": false
+    },
+    {
+     "w": "vinte",
+     "start": 43.502,
+     "end": 43.811,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 43.811,
+     "end": 43.966,
+     "hl": false
+    },
+    {
+     "w": "sete",
+     "start": 43.966,
+     "end": 44.275,
+     "hl": false
+    },
+    {
+     "w": "ou",
+     "start": 44.275,
+     "end": 44.43,
+     "hl": false
+    },
+    {
+     "w": "duzentos",
+     "start": 44.43,
+     "end": 44.894,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 44.894,
+     "end": 45.049,
+     "hl": false
+    },
+    {
+     "w": "vinte",
+     "start": 45.049,
+     "end": 45.358,
+     "hl": false
+    },
+    {
+     "w": "volts",
+     "start": 45.358,
+     "end": 45.714,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "text": "E ela nem fica parada: a corrente muda de sentido cento e vinte vezes por segundo.",
+   "start": 46.164,
+   "end": 51.413,
+   "words": [
+    {
+     "w": "E",
+     "start": 46.164,
+     "end": 46.325,
+     "hl": false
+    },
+    {
+     "w": "ela",
+     "start": 46.325,
+     "end": 46.647,
+     "hl": false
+    },
+    {
+     "w": "nem",
+     "start": 46.647,
+     "end": 46.808,
+     "hl": false
+    },
+    {
+     "w": "fica",
+     "start": 46.808,
+     "end": 47.13,
+     "hl": false
+    },
+    {
+     "w": "parada",
+     "start": 47.13,
+     "end": 47.822,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "start": 47.822,
+     "end": 47.983,
+     "hl": false
+    },
+    {
+     "w": "corrente",
+     "start": 47.983,
+     "end": 48.466,
+     "hl": false
+    },
+    {
+     "w": "muda",
+     "start": 48.466,
+     "end": 48.788,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "start": 48.788,
+     "end": 48.949,
+     "hl": false
+    },
+    {
+     "w": "sentido",
+     "start": 48.949,
+     "end": 49.432,
+     "hl": true
+    },
+    {
+     "w": "cento",
+     "start": 49.432,
+     "end": 49.754,
+     "hl": false
+    },
+    {
+     "w": "e",
+     "start": 49.754,
+     "end": 49.915,
+     "hl": false
+    },
+    {
+     "w": "vinte",
+     "start": 49.915,
+     "end": 50.237,
+     "hl": false
+    },
+    {
+     "w": "vezes",
+     "start": 50.237,
+     "end": 50.559,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "start": 50.559,
+     "end": 50.72,
+     "hl": false
+    },
+    {
+     "w": "segundo",
+     "start": 50.72,
+     "end": 51.413,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "text": "Ou seja: cada vez que você carrega o celular, tem uma cachoeira trabalhando pra você.",
+   "start": 51.863,
+   "end": 56.685,
+   "words": [
+    {
+     "w": "Ou",
+     "start": 51.863,
+     "end": 52.009,
+     "hl": false
+    },
+    {
+     "w": "seja",
+     "start": 52.009,
+     "end": 52.493,
+     "hl": false
+    },
+    {
+     "w": "cada",
+     "start": 52.493,
+     "end": 52.786,
+     "hl": false
+    },
+    {
+     "w": "vez",
+     "start": 52.786,
+     "end": 52.933,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "start": 52.933,
+     "end": 53.079,
+     "hl": false
+    },
+    {
+     "w": "você",
+     "start": 53.079,
+     "end": 53.372,
+     "hl": false
+    },
+    {
+     "w": "carrega",
+     "start": 53.372,
+     "end": 53.812,
+     "hl": false
+    },
+    {
+     "w": "o",
+     "start": 53.812,
+     "end": 53.959,
+     "hl": false
+    },
+    {
+     "w": "celular",
+     "start": 53.959,
+     "end": 54.589,
+     "hl": false
+    },
+    {
+     "w": "tem",
+     "start": 54.589,
+     "end": 54.735,
+     "hl": false
+    },
+    {
+     "w": "uma",
+     "start": 54.735,
+     "end": 55.028,
+     "hl": false
+    },
+    {
+     "w": "cachoeira",
+     "start": 55.028,
+     "end": 55.468,
+     "hl": true
+    },
+    {
+     "w": "trabalhando",
+     "start": 55.468,
+     "end": 56.054,
+     "hl": false
+    },
+    {
+     "w": "pra",
+     "start": 56.054,
+     "end": 56.201,
+     "hl": false
+    },
+    {
+     "w": "você",
+     "start": 56.201,
+     "end": 56.684,
+     "hl": false
+    }
+   ]
+  }
+ ]
+}

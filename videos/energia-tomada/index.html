@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Como a energia chega na sua tomada</title>
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#c{position:absolute;inset:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0;pointer-events:none;font-family:'Inter','DejaVu Sans',sans-serif;overflow:hidden}
+#cap{position:absolute;left:0;right:0;top:1150px;text-align:center;font-weight:900;font-size:124px;line-height:1;color:#fff;
+  -webkit-text-stroke:16px #141414;paint-order:stroke fill;letter-spacing:-1px;text-shadow:0 10px 0 rgba(0,0,0,.35)}
+#cap span{display:inline-block}
+.lab{position:absolute;left:0;top:0;font-weight:900;font-size:60px;color:#FFD21F;-webkit-text-stroke:11px #1a1a1a;
+  paint-order:stroke fill;white-space:nowrap;letter-spacing:.5px}
+.lab.big{font-size:96px;-webkit-text-stroke:15px #1a1a1a}
+#meter{position:absolute;left:50%;top:250px;transform:translateX(-50%);display:none;align-items:center;gap:22px;
+  background:rgba(14,16,22,.82);border:6px solid #FFD21F;border-radius:999px;padding:18px 46px 22px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+#meter .ic{width:64px;height:64px}
+#meter .v{font-weight:900;font-size:92px;color:#fff;letter-spacing:-1px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#meter .u{font-weight:900;font-size:54px;color:#FFD21F;margin-left:6px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="ui"><div id="labs"></div>
+<div id="meter"><svg class="ic" viewBox="0 0 64 64"><path d="M36 4 12 36h16l-4 24 26-34H34z" fill="#FFD21F" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/></svg><span class="v" id="mv">0</span></div>
+<div id="cap"><span id="capw"></span></div><div id="flash"></div></div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="./scene.js"></script>
+</body></html>
