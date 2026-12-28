@@ -1,0 +1,14 @@
+[
+ {"id":"s1","text":"Você mistura farinha, água e um pozinho, e a massa dobra de tamanho. Como?","hl":["dobra"]},
+ {"id":"s2","text":"Esse pozinho é fermento: milhões de seres vivos chamados leveduras.","hl":["leveduras"]},
+ {"id":"s3","text":"Na massa seca elas dormem. Com água morna, elas acordam com fome.","hl":["acordam","fome"]},
+ {"id":"s4","text":"A comida delas é o açúcar que a farinha esconde.","hl":["açúcar"]},
+ {"id":"s5","text":"Elas comem, e soltam um gás chamado gás carbônico.","hl":["gás","carbônico"]},
+ {"id":"s6","text":"Só que gás solto não faz massa crescer. Ele precisa ficar preso.","hl":["preso"]},
+ {"id":"s7","text":"Quando você sova, as proteínas da farinha formam o glúten, uma rede elástica.","hl":["glúten","rede"]},
+ {"id":"s8","text":"O gás empurra a rede, que estica como um balão, e a massa infla.","hl":["balão","infla"]},
+ {"id":"s9","text":"No forno, o calor faz o gás se expandir ainda mais.","hl":["calor"]},
+ {"id":"s10","text":"Perto de sessenta graus, as leveduras morrem, e a massa firma.","hl":["morrem","firma"]},
+ {"id":"s11","text":"Na superfície, açúcar e proteína reagem com o calor e viram essa crosta dourada.","hl":["crosta","dourada"]},
+ {"id":"s12","text":"Ou seja: o pão cresce porque seres vivos comem, e a rede segura o gás.","hl":["comem","segura"]}
+]

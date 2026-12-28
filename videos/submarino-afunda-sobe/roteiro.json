@@ -1,0 +1,14 @@
+[
+ {"id":"s1","text":"Um submarino pesa milhares de toneladas, mas desce e sobe quando quer.","hl":["desce","sobe"]},
+ {"id":"s2","text":"A água empurra qualquer coisa para cima. Isso se chama empuxo.","hl":["empuxo"]},
+ {"id":"s3","text":"Pesa mais que o empurrão? Afunda. Pesa menos? Flutua.","hl":["Afunda","Flutua"]},
+ {"id":"s4","text":"Dentro do casco ficam tanques de lastro, vazios, só com ar.","hl":["lastro"]},
+ {"id":"s5","text":"Para descer, ele abre as válvulas: o ar sai e a água do mar entra.","hl":["válvulas","entra"]},
+ {"id":"s6","text":"Agora ele pesa mais que o empurrão, e começa a afundar.","hl":["afundar"]},
+ {"id":"s7","text":"Quando o peso fica igual ao empuxo, ele para, parado no meio da água.","hl":["igual","parado"]},
+ {"id":"s8","text":"Para subir, o ar comprimido entra nos tanques e empurra a água para fora.","hl":["comprimido"]},
+ {"id":"s9","text":"Ele fica mais leve, o empuxo vence, e o submarino sobe.","hl":["leve","sobe"]},
+ {"id":"s10","text":"Só que, a cada dez metros de fundura, a água aperta uma atmosfera a mais.","hl":["aperta","atmosfera"]},
+ {"id":"s11","text":"Por isso o casco é de aço grosso: pra não amassar.","hl":["aço","grosso"]},
+ {"id":"s12","text":"Ou seja: ele não nada pra baixo. Ele troca ar por água, e muda o próprio peso.","hl":["troca","peso"]}
+]
