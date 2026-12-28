@@ -1,9 +1,10 @@
 #!/bin/bash
 # ../60s-kit/montar.sh <slug> <trilha.py>  (rodar dentro da pasta do episódio)
+# CORPO=1 usa um out/body.mp4 já pronto (ex.: depois de recuperar um render interrompido).
 # Junta as 3 partes (58 s) + vinheta zuum. (2 s) com o cronômetro por cima, mixa o áudio e normaliza em -14 LUFS.
 set -e; S=$1; VIN=/mnt/project-files/branding/intro-zuum-1080x1920.mp4
-printf "file 'part_0.mp4'\nfile 'part_1.mp4'\nfile 'part_2.mp4'\n" > out/parts.txt
-ffmpeg -v error -y -f concat -safe 0 -i out/parts.txt -c copy out/body.mp4
+[ -n "$CORPO" ] || printf "file 'part_0.mp4'\nfile 'part_1.mp4'\nfile 'part_2.mp4'\n" > out/parts.txt
+[ -n "$CORPO" ] || ffmpeg -v error -y -f concat -safe 0 -i out/parts.txt -c copy out/body.mp4
 python3 "$2"
 ffmpeg -v error -y -i out/body.mp4 -i "$VIN" -framerate 60 -i out/ovl/%04d.png -i out/mix_body.wav -i out/mix_end.wav -filter_complex "
 [1:v]fps=60,format=yuv420p,setsar=1[vin];[2:v]format=rgba[ov];[vin][ov]overlay=0:0:format=auto,format=yuv420p[end];
