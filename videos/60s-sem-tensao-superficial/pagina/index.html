@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>60 segundos sem tensão superficial</title>
+<meta name="claude:search" content="Página de entrega do vídeo vertical 60 segundos sem tensão superficial, de 60 segundos, com cronômetro na tela. Tem player, botão de baixar, descrição com hashtags para copiar e os horários de postagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121216;--card:#1d1d24;--ink:#fff;--mute:#b8b8c4;--c2:#5fd8ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Inter Tight',system-ui,sans-serif;overflow-x:clip}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;align-items:start}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 8px;font-weight:900}
+h1 span{color:var(--c2)}
+h2{font-size:19px;margin:0 0 8px}
+p{margin:0 0 10px;color:var(--mute)}
+video{width:100%;aspect-ratio:9/16;background:#000;border-radius:16px;display:block}
+section{background:var(--card);border-radius:16px;padding:16px;margin-bottom:16px}
+button{font:700 17px 'Inter Tight',sans-serif;min-height:48px;width:100%;border:0;border-radius:12px;background:var(--c2);color:#101014;cursor:pointer;margin-top:10px}
+button.sec{background:#2c2c36;color:#fff}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button:disabled{opacity:.6}
+pre{white-space:pre-wrap;background:#0d0d10;border-radius:10px;padding:12px;margin:0;font:15px/1.5 'Inter Tight',sans-serif;color:#fff}
+.st{min-height:1.4em;font-size:14px;color:var(--mute);margin:6px 0 0}
+ul{margin:0;padding-left:18px;color:var(--mute)}
+li b{color:#fff}
+</style>
+</head>
+<body>
+<main>
+<div>
+<video controls playsinline preload="metadata" src="60s-sem-tensao-superficial.mp4"></video>
+<button id="dl">Baixar vídeo</button>
+<p class="st" id="dls"></p>
+</div>
+<div>
+<h1>60 segundos <span>sem tensão superficial</span></h1>
+<p>Sábado, 02/01. 58 s de história com o cronômetro em tempo real e os 2 s da vinheta zuum., onde o relógio zera e a "pele" da água volta.</p>
+<section>
+<h2>Descrição e hashtags</h2>
+<pre id="txt">E se a água perdesse a "pele" por 60 segundos? 💧 Inseto afunda, a chuva vira neblina e o castelo de areia desaba.
+
+#60segundossem #tensaosuperficial #fisica #ciencia #curiosidades</pre>
+<button class="sec" id="cp">Copiar texto</button>
+<p class="st" id="cps"></p>
+</section>
+<section>
+<h2>Quando postar (horário de Brasília)</h2>
+<ul><li><b>Instagram Reels:</b> sábado, 13h00</li><li><b>TikTok:</b> sábado, 17h00</li></ul>
+</section>
+<section>
+<h2>O que tem no vídeo</h2>
+<ul><li>Voz do Roger, trilha própria "Pele d'água" (harpa e copos de cristal, 84 bpm) e efeitos só deste vídeo.</li><li>Gota na folha, inseto na lagoa, bolha de sabão, chuva virando neblina, castelo de areia, papel e canetinha, seiva da árvore e o pulmão.</li></ul>
+</section>
+</div>
+</main>
+<script>
+{
+let dl=null;
+window.claude?.use?.('downloads').then(d=>{dl=d}).catch(()=>{});
+const b=document.getElementById('dl'),s=document.getElementById('dls');
+b.addEventListener('click',async()=>{
+if(!dl){s.textContent='Download indisponível aqui. Use o menu ⋮ do player.';return}
+b.disabled=true;s.textContent='Preparando o arquivo…';
+try{const r=await fetch('60s-sem-tensao-superficial.mp4');const blob=await r.blob();await dl.save({filename:'60s-sem-tensao-superficial.mp4',data:blob});s.textContent='Pronto! Confira seus downloads.'}
+catch(e){s.textContent='Não deu pra baixar. Tenta de novo ou use o menu ⋮ do player.'}
+b.disabled=false;
+});
+const c=document.getElementById('cp'),cs=document.getElementById('cps');
+c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('txt').textContent);cs.textContent='Copiado!'}catch(e){cs.textContent='Segure o dedo no texto para copiar.'}});
+}
+</script>
+</body>
+</html>
