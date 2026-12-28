@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>60 segundos sem gravidade</title>
+<style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+body.ovl{background:transparent}
+body.ovl #c,body.ovl #labs,body.ovl #cap,body.ovl #flash,body.ovl #alt{display:none}
+#c{position:absolute;inset:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0;pointer-events:none;font-family:'Inter','DejaVu Sans',sans-serif;overflow:hidden}
+#cap{position:absolute;left:0;right:0;top:1150px;text-align:center;font-weight:900;font-size:124px;line-height:1;color:#fff;
+  -webkit-text-stroke:16px #141414;paint-order:stroke fill;letter-spacing:-1px;text-shadow:0 10px 0 rgba(0,0,0,.35)}
+#cap span{display:inline-block}
+.lab{position:absolute;left:0;top:0;font-weight:900;font-size:60px;color:#FFD21F;-webkit-text-stroke:11px #1a1a1a;
+  paint-order:stroke fill;white-space:nowrap;letter-spacing:.5px}
+.lab.big{font-size:92px;-webkit-text-stroke:15px #1a1a1a}
+.lab.blue{color:#7fe3ff}
+.lab.red{color:#ff5a4a}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#timer{position:absolute;left:50%;top:150px;transform-origin:50% 0;display:flex;flex-direction:column;align-items:center}
+#tbox{background:rgba(14,14,18,.82);border:5px solid #2a2a33;border-radius:34px;padding:6px 34px 0 34px;display:flex;align-items:baseline;
+  box-shadow:0 14px 40px rgba(0,0,0,.45)}
+#tmain{font-weight:900;font-size:150px;line-height:1.08;color:#ff3b30;font-variant-numeric:tabular-nums;letter-spacing:-2px;
+  text-shadow:0 0 28px rgba(255,59,48,.75),0 0 6px rgba(255,120,100,.9)}
+#tdec{font-weight:900;font-size:70px;color:#ff3b30;opacity:.85;font-variant-numeric:tabular-nums;margin-left:6px;
+  text-shadow:0 0 18px rgba(255,59,48,.6)}
+#tlab{margin-top:14px;font-weight:900;font-size:40px;letter-spacing:9px;color:#fff;background:#ff3b30;border-radius:14px;padding:6px 20px 6px 29px;
+  box-shadow:0 8px 22px rgba(0,0,0,.35)}
+#tlab.back{background:#2fbf5b}
+#alt{position:absolute;left:56px;top:520px;width:220px;height:520px;opacity:0}
+#alt .bar{position:absolute;left:0;top:0;width:12px;height:520px;border-radius:6px;background:rgba(14,14,18,.6);border:3px solid rgba(255,255,255,.75);box-sizing:border-box}
+#alt .fill{position:absolute;left:3px;bottom:3px;width:6px;border-radius:3px;background:#FFD21F;box-shadow:0 0 14px rgba(255,210,31,.8)}
+#alt .tk{position:absolute;left:18px;font-weight:900;font-size:24px;line-height:24px;color:#fff;-webkit-text-stroke:5px #1a1a1a;paint-order:stroke fill;transform:translateY(-50%);opacity:.85}
+#alt .chip{position:absolute;left:24px;background:#FFD21F;color:#17171b;font-weight:900;font-size:46px;line-height:1;padding:9px 16px 10px;border-radius:14px;transform:translateY(-50%);white-space:nowrap;font-variant-numeric:tabular-nums;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+</style></head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="ui"><div id="labs"></div><div id="cap"><span id="capw"></span></div>
+<div id="timer"><div id="tbox"><span id="tmain">1:00</span><span id="tdec">.0</span></div><div id="tlab">SEM GRAVIDADE</div></div>
+<div id="alt"><div class="bar"></div><div class="fill" id="afill"></div><div class="tk" style="top:0">50 m</div><div class="tk" style="top:260px">25 m</div><div class="tk" style="top:520px">0</div><div class="chip" id="achip">0,0 m</div></div>
+<div id="flash"></div></div>
+<script>window.CFG={label:'SEM GRAVIDADE',back:'GRAVIDADE VOLTOU',fog:'#cfe6f2',hemi:['#d8ecff','#d9c39a'],sunLight:'#fff3dc',
+sky:{top:'#2f86d6',hor:'#cfeaf7',gnd:'#d8c7a0',sunDir:[.42,.78,.36],sunCol:'#fff2d2',sunK:.8,cloud:.46,cloudCol:'#ffffff',cloudDark:'#b9cbdb'}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="./scene.js"></script>
+</body></html>

@@ -1,0 +1,84 @@
+[
+ {
+  "id": "s1",
+  "text": "A gravidade da Terra acabou de sumir. Você tem sessenta segundos.",
+  "hl": [
+   "gravidade"
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Primeiro: ninguém te empurrou. Você não dispara pro céu.",
+  "hl": [
+   "céu"
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Mas a Terra gira a mais de mil e quinhentos quilômetros por hora, e você segue em linha reta.",
+  "hl": [
+   "gira",
+   "reta"
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "O chão vai fazendo a curva e se afasta. Devagar: um metro e meio em dez segundos.",
+  "hl": [
+   "chão",
+   "curva"
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "A bola, a areia, até o mar inteiro sobem junto, como um elevador lento.",
+  "hl": [
+   "mar",
+   "elevador"
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Pular é proibido. Um pulinho de nada e você nunca mais volta.",
+  "hl": [
+   "proibido"
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "Lá em cima, a Lua escapa pela tangente a mais de mil metros por segundo.",
+  "hl": [
+   "lua",
+   "tangente"
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "O ar do topo da atmosfera começa a vazar pro espaço. Aqui embaixo, ainda dá pra respirar.",
+  "hl": [
+   "vazar",
+   "respirar"
+  ]
+ },
+ {
+  "id": "s9",
+  "text": "Faltando quinze segundos, você já está na altura de um prédio de dez andares.",
+  "hl": [
+   "quinze"
+  ]
+ },
+ {
+  "id": "s10",
+  "text": "Quase quarenta metros. A praia lá embaixo parece maquete.",
+  "hl": [
+   "maquete"
+  ]
+ },
+ {
+  "id": "s11",
+  "text": "E aí... a gravidade volta.",
+  "hl": [
+   "volta"
+  ]
+ }
+]

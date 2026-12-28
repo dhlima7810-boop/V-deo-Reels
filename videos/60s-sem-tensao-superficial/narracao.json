@@ -1,0 +1,1029 @@
+{
+"duration": 58.0,
+"lines": [
+{
+"id": "s1",
+"text": "A tensão superficial da água acabou de sumir. Sessenta segundos sem ela.",
+"start": 0.12,
+"end": 5.28,
+"words": [
+{
+"w": "A",
+"start": 0.12,
+"end": 0.28,
+"hl": false
+},
+{
+"w": "tensão",
+"start": 0.28,
+"end": 0.62,
+"hl": false
+},
+{
+"w": "superficial",
+"start": 0.62,
+"end": 1.12,
+"hl": true
+},
+{
+"w": "da",
+"start": 1.12,
+"end": 1.54,
+"hl": false
+},
+{
+"w": "água",
+"start": 1.54,
+"end": 1.92,
+"hl": false
+},
+{
+"w": "acabou",
+"start": 1.92,
+"end": 2.34,
+"hl": false
+},
+{
+"w": "de",
+"start": 2.34,
+"end": 2.76,
+"hl": false
+},
+{
+"w": "sumir",
+"start": 2.76,
+"end": 3.2,
+"hl": false
+},
+{
+"w": "Sessenta",
+"start": 3.6,
+"end": 4.24,
+"hl": false
+},
+{
+"w": "segundos",
+"start": 4.24,
+"end": 4.72,
+"hl": false
+},
+{
+"w": "sem",
+"start": 4.72,
+"end": 5.06,
+"hl": false
+},
+{
+"w": "ela",
+"start": 5.06,
+"end": 5.28,
+"hl": false
+}
+]
+},
+{
+"id": "s2",
+"text": "Quase ninguém conhece, mas ela é uma pele invisível que cobre toda a água.",
+"start": 5.965,
+"end": 10.525,
+"words": [
+{
+"w": "Quase",
+"start": 5.965,
+"end": 6.205,
+"hl": false
+},
+{
+"w": "ninguém",
+"start": 6.205,
+"end": 6.445,
+"hl": false
+},
+{
+"w": "conhece",
+"start": 6.445,
+"end": 7.085,
+"hl": false
+},
+{
+"w": "mas",
+"start": 7.325,
+"end": 7.505,
+"hl": false
+},
+{
+"w": "ela",
+"start": 7.505,
+"end": 7.805,
+"hl": false
+},
+{
+"w": "é",
+"start": 7.805,
+"end": 7.945,
+"hl": false
+},
+{
+"w": "uma",
+"start": 7.945,
+"end": 8.085,
+"hl": false
+},
+{
+"w": "pele",
+"start": 8.085,
+"end": 8.345,
+"hl": true
+},
+{
+"w": "invisível",
+"start": 8.345,
+"end": 9.125,
+"hl": true
+},
+{
+"w": "que",
+"start": 9.125,
+"end": 9.325,
+"hl": false
+},
+{
+"w": "cobre",
+"start": 9.325,
+"end": 9.625,
+"hl": false
+},
+{
+"w": "toda",
+"start": 9.625,
+"end": 9.985,
+"hl": false
+},
+{
+"w": "a",
+"start": 9.985,
+"end": 10.285,
+"hl": false
+},
+{
+"w": "água",
+"start": 10.285,
+"end": 10.525,
+"hl": false
+}
+]
+},
+{
+"id": "s3",
+"text": "O inseto que andava em cima da lagoa... afunda. Era essa pele que segurava ele.",
+"start": 11.19,
+"end": 16.49,
+"words": [
+{
+"w": "O",
+"start": 11.19,
+"end": 11.29,
+"hl": false
+},
+{
+"w": "inseto",
+"start": 11.29,
+"end": 11.67,
+"hl": false
+},
+{
+"w": "que",
+"start": 11.67,
+"end": 11.89,
+"hl": false
+},
+{
+"w": "andava",
+"start": 11.89,
+"end": 12.15,
+"hl": false
+},
+{
+"w": "em",
+"start": 12.15,
+"end": 12.31,
+"hl": false
+},
+{
+"w": "cima",
+"start": 12.31,
+"end": 12.57,
+"hl": false
+},
+{
+"w": "da",
+"start": 12.57,
+"end": 12.71,
+"hl": false
+},
+{
+"w": "lagoa",
+"start": 12.71,
+"end": 13.23,
+"hl": false
+},
+{
+"w": "afunda",
+"start": 13.59,
+"end": 14.25,
+"hl": true
+},
+{
+"w": "Era",
+"start": 14.59,
+"end": 14.79,
+"hl": false
+},
+{
+"w": "essa",
+"start": 14.79,
+"end": 15.13,
+"hl": false
+},
+{
+"w": "pele",
+"start": 15.13,
+"end": 15.55,
+"hl": false
+},
+{
+"w": "que",
+"start": 15.55,
+"end": 15.73,
+"hl": false
+},
+{
+"w": "segurava",
+"start": 15.73,
+"end": 16.19,
+"hl": false
+},
+{
+"w": "ele",
+"start": 16.19,
+"end": 16.49,
+"hl": false
+}
+]
+},
+{
+"id": "s4",
+"text": "Bolha de sabão? Não existe mais. Sem pele, não tem bolha.",
+"start": 17.175,
+"end": 20.895,
+"words": [
+{
+"w": "Bolha",
+"start": 17.175,
+"end": 17.395,
+"hl": true
+},
+{
+"w": "de",
+"start": 17.395,
+"end": 17.515,
+"hl": false
+},
+{
+"w": "sabão",
+"start": 17.515,
+"end": 17.875,
+"hl": true
+},
+{
+"w": "Não",
+"start": 18.215,
+"end": 18.455,
+"hl": false
+},
+{
+"w": "existe",
+"start": 18.455,
+"end": 18.715,
+"hl": false
+},
+{
+"w": "mais",
+"start": 18.715,
+"end": 19.035,
+"hl": false
+},
+{
+"w": "Sem",
+"start": 19.555,
+"end": 19.695,
+"hl": false
+},
+{
+"w": "pele",
+"start": 19.695,
+"end": 20.055,
+"hl": false
+},
+{
+"w": "não",
+"start": 20.335,
+"end": 20.415,
+"hl": false
+},
+{
+"w": "tem",
+"start": 20.415,
+"end": 20.575,
+"hl": false
+},
+{
+"w": "bolha",
+"start": 20.575,
+"end": 20.895,
+"hl": true
+}
+]
+},
+{
+"id": "s5",
+"text": "A chuva para de cair em gotas. O ar despedaça a água, e ela desce como neblina.",
+"start": 21.58,
+"end": 27.28,
+"words": [
+{
+"w": "A",
+"start": 21.58,
+"end": 21.7,
+"hl": false
+},
+{
+"w": "chuva",
+"start": 21.7,
+"end": 22.1,
+"hl": false
+},
+{
+"w": "para",
+"start": 22.1,
+"end": 22.46,
+"hl": false
+},
+{
+"w": "de",
+"start": 22.46,
+"end": 22.66,
+"hl": false
+},
+{
+"w": "cair",
+"start": 22.66,
+"end": 22.88,
+"hl": false
+},
+{
+"w": "em",
+"start": 22.88,
+"end": 23.06,
+"hl": false
+},
+{
+"w": "gotas",
+"start": 23.06,
+"end": 23.46,
+"hl": false
+},
+{
+"w": "O",
+"start": 23.92,
+"end": 24.0,
+"hl": false
+},
+{
+"w": "ar",
+"start": 24.0,
+"end": 24.22,
+"hl": false
+},
+{
+"w": "despedaça",
+"start": 24.22,
+"end": 25.14,
+"hl": true
+},
+{
+"w": "a",
+"start": 25.14,
+"end": 25.3,
+"hl": false
+},
+{
+"w": "água",
+"start": 25.3,
+"end": 25.56,
+"hl": false
+},
+{
+"w": "e",
+"start": 25.88,
+"end": 25.92,
+"hl": false
+},
+{
+"w": "ela",
+"start": 25.92,
+"end": 26.04,
+"hl": false
+},
+{
+"w": "desce",
+"start": 26.04,
+"end": 26.54,
+"hl": false
+},
+{
+"w": "como",
+"start": 26.54,
+"end": 26.74,
+"hl": false
+},
+{
+"w": "neblina",
+"start": 26.74,
+"end": 27.28,
+"hl": true
+}
+]
+},
+{
+"id": "s6",
+"text": "O castelo de areia desmorona. Eram pontinhas de água entre os grãos que seguravam tudo.",
+"start": 27.945,
+"end": 33.025,
+"words": [
+{
+"w": "O",
+"start": 27.945,
+"end": 28.025,
+"hl": false
+},
+{
+"w": "castelo",
+"start": 28.025,
+"end": 28.445,
+"hl": false
+},
+{
+"w": "de",
+"start": 28.445,
+"end": 28.625,
+"hl": false
+},
+{
+"w": "areia",
+"start": 28.625,
+"end": 28.925,
+"hl": false
+},
+{
+"w": "desmorona",
+"start": 28.925,
+"end": 29.645,
+"hl": true
+},
+{
+"w": "Eram",
+"start": 30.065,
+"end": 30.245,
+"hl": false
+},
+{
+"w": "pontinhas",
+"start": 30.245,
+"end": 30.765,
+"hl": true
+},
+{
+"w": "de",
+"start": 30.765,
+"end": 31.005,
+"hl": false
+},
+{
+"w": "água",
+"start": 31.005,
+"end": 31.285,
+"hl": false
+},
+{
+"w": "entre",
+"start": 31.285,
+"end": 31.505,
+"hl": false
+},
+{
+"w": "os",
+"start": 31.505,
+"end": 31.665,
+"hl": false
+},
+{
+"w": "grãos",
+"start": 31.665,
+"end": 31.945,
+"hl": false
+},
+{
+"w": "que",
+"start": 31.945,
+"end": 32.125,
+"hl": false
+},
+{
+"w": "seguravam",
+"start": 32.125,
+"end": 32.605,
+"hl": false
+},
+{
+"w": "tudo",
+"start": 32.605,
+"end": 33.025,
+"hl": false
+}
+]
+},
+{
+"id": "s7",
+"text": "O papel-toalha não puxa mais a água. E a canetinha para de escrever.",
+"start": 33.69,
+"end": 37.79,
+"words": [
+{
+"w": "O",
+"start": 33.69,
+"end": 33.81,
+"hl": false
+},
+{
+"w": "papel-toalha",
+"start": 33.81,
+"end": 34.55,
+"hl": false
+},
+{
+"w": "não",
+"start": 34.55,
+"end": 34.79,
+"hl": false
+},
+{
+"w": "puxa",
+"start": 34.79,
+"end": 35.21,
+"hl": false
+},
+{
+"w": "mais",
+"start": 35.21,
+"end": 35.39,
+"hl": false
+},
+{
+"w": "a",
+"start": 35.39,
+"end": 35.57,
+"hl": false
+},
+{
+"w": "água",
+"start": 35.57,
+"end": 35.81,
+"hl": false
+},
+{
+"w": "E",
+"start": 36.11,
+"end": 36.19,
+"hl": false
+},
+{
+"w": "a",
+"start": 36.19,
+"end": 36.27,
+"hl": false
+},
+{
+"w": "canetinha",
+"start": 36.27,
+"end": 36.81,
+"hl": true
+},
+{
+"w": "para",
+"start": 36.81,
+"end": 37.23,
+"hl": false
+},
+{
+"w": "de",
+"start": 37.23,
+"end": 37.43,
+"hl": false
+},
+{
+"w": "escrever",
+"start": 37.43,
+"end": 37.79,
+"hl": false
+}
+]
+},
+{
+"id": "s8",
+"text": "Nas árvores, a água que sobe até as folhas perde o apoio, e entra ar nos canos da planta.",
+"start": 38.475,
+"end": 44.015,
+"words": [
+{
+"w": "Nas",
+"start": 38.475,
+"end": 38.635,
+"hl": false
+},
+{
+"w": "árvores",
+"start": 38.635,
+"end": 39.095,
+"hl": false
+},
+{
+"w": "a",
+"start": 39.455,
+"end": 39.515,
+"hl": false
+},
+{
+"w": "água",
+"start": 39.515,
+"end": 39.755,
+"hl": false
+},
+{
+"w": "que",
+"start": 39.755,
+"end": 39.915,
+"hl": false
+},
+{
+"w": "sobe",
+"start": 39.915,
+"end": 40.335,
+"hl": false
+},
+{
+"w": "até",
+"start": 40.335,
+"end": 40.515,
+"hl": false
+},
+{
+"w": "as",
+"start": 40.515,
+"end": 40.715,
+"hl": false
+},
+{
+"w": "folhas",
+"start": 40.715,
+"end": 41.095,
+"hl": false
+},
+{
+"w": "perde",
+"start": 41.095,
+"end": 41.475,
+"hl": false
+},
+{
+"w": "o",
+"start": 41.475,
+"end": 41.635,
+"hl": false
+},
+{
+"w": "apoio",
+"start": 41.635,
+"end": 42.055,
+"hl": false
+},
+{
+"w": "e",
+"start": 42.055,
+"end": 42.395,
+"hl": false
+},
+{
+"w": "entra",
+"start": 42.395,
+"end": 42.695,
+"hl": false
+},
+{
+"w": "ar",
+"start": 42.695,
+"end": 42.995,
+"hl": true
+},
+{
+"w": "nos",
+"start": 42.995,
+"end": 43.175,
+"hl": false
+},
+{
+"w": "canos",
+"start": 43.175,
+"end": 43.495,
+"hl": false
+},
+{
+"w": "da",
+"start": 43.495,
+"end": 43.615,
+"hl": false
+},
+{
+"w": "planta",
+"start": 43.615,
+"end": 44.015,
+"hl": false
+}
+]
+},
+{
+"id": "s9",
+"text": "E o seu pulmão? Fica até mais fácil de encher. Essa força é o que tenta fechar os alvéolos.",
+"start": 44.64,
+"end": 50.22,
+"words": [
+{
+"w": "E",
+"start": 44.64,
+"end": 44.68,
+"hl": false
+},
+{
+"w": "o",
+"start": 44.68,
+"end": 44.76,
+"hl": false
+},
+{
+"w": "seu",
+"start": 44.76,
+"end": 44.84,
+"hl": false
+},
+{
+"w": "pulmão",
+"start": 44.84,
+"end": 45.22,
+"hl": true
+},
+{
+"w": "Fica",
+"start": 45.22,
+"end": 45.76,
+"hl": false
+},
+{
+"w": "até",
+"start": 45.76,
+"end": 46.02,
+"hl": false
+},
+{
+"w": "mais",
+"start": 46.02,
+"end": 46.2,
+"hl": false
+},
+{
+"w": "fácil",
+"start": 46.2,
+"end": 46.54,
+"hl": true
+},
+{
+"w": "de",
+"start": 46.54,
+"end": 46.74,
+"hl": false
+},
+{
+"w": "encher",
+"start": 46.74,
+"end": 46.98,
+"hl": false
+},
+{
+"w": "Essa",
+"start": 47.38,
+"end": 47.62,
+"hl": false
+},
+{
+"w": "força",
+"start": 47.62,
+"end": 48.12,
+"hl": false
+},
+{
+"w": "é",
+"start": 48.12,
+"end": 48.38,
+"hl": false
+},
+{
+"w": "o",
+"start": 48.38,
+"end": 48.46,
+"hl": false
+},
+{
+"w": "que",
+"start": 48.46,
+"end": 48.58,
+"hl": false
+},
+{
+"w": "tenta",
+"start": 48.58,
+"end": 48.96,
+"hl": false
+},
+{
+"w": "fechar",
+"start": 48.96,
+"end": 49.44,
+"hl": false
+},
+{
+"w": "os",
+"start": 49.44,
+"end": 49.58,
+"hl": false
+},
+{
+"w": "alvéolos",
+"start": 49.58,
+"end": 50.22,
+"hl": false
+}
+]
+},
+{
+"id": "s10",
+"text": "Tanto que o pulmão fabrica um tipo de sabão natural, só pra diminuir essa força.",
+"start": 50.685,
+"end": 55.045,
+"words": [
+{
+"w": "Tanto",
+"start": 50.685,
+"end": 50.885,
+"hl": false
+},
+{
+"w": "que",
+"start": 50.885,
+"end": 51.085,
+"hl": false
+},
+{
+"w": "o",
+"start": 51.085,
+"end": 51.165,
+"hl": false
+},
+{
+"w": "pulmão",
+"start": 51.165,
+"end": 51.505,
+"hl": false
+},
+{
+"w": "fabrica",
+"start": 51.505,
+"end": 51.985,
+"hl": false
+},
+{
+"w": "um",
+"start": 51.985,
+"end": 52.065,
+"hl": false
+},
+{
+"w": "tipo",
+"start": 52.065,
+"end": 52.265,
+"hl": false
+},
+{
+"w": "de",
+"start": 52.265,
+"end": 52.445,
+"hl": false
+},
+{
+"w": "sabão",
+"start": 52.445,
+"end": 52.805,
+"hl": true
+},
+{
+"w": "natural",
+"start": 52.805,
+"end": 53.345,
+"hl": false
+},
+{
+"w": "só",
+"start": 53.345,
+"end": 53.785,
+"hl": false
+},
+{
+"w": "pra",
+"start": 53.785,
+"end": 53.965,
+"hl": false
+},
+{
+"w": "diminuir",
+"start": 53.965,
+"end": 54.405,
+"hl": false
+},
+{
+"w": "essa",
+"start": 54.405,
+"end": 54.625,
+"hl": false
+},
+{
+"w": "força",
+"start": 54.625,
+"end": 55.045,
+"hl": false
+}
+]
+},
+{
+"id": "s11",
+"text": "E a pele da água volta.",
+"start": 55.73,
+"end": 57.07,
+"words": [
+{
+"w": "E",
+"start": 55.73,
+"end": 55.79,
+"hl": false
+},
+{
+"w": "a",
+"start": 55.79,
+"end": 55.87,
+"hl": false
+},
+{
+"w": "pele",
+"start": 55.87,
+"end": 56.17,
+"hl": false
+},
+{
+"w": "da",
+"start": 56.17,
+"end": 56.35,
+"hl": false
+},
+{
+"w": "água",
+"start": 56.35,
+"end": 56.69,
+"hl": false
+},
+{
+"w": "volta",
+"start": 56.69,
+"end": 57.07,
+"hl": true
+}
+]
+}
+]
+}

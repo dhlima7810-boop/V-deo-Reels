@@ -672,7 +672,7 @@ const _gtaoRender = gtao.render.bind(gtao);
 gtao.render = (...a) => { const hid = []; scene.traverseVisible(o => { if (isNoAO(o)) hid.push(o); }); hid.forEach(o => o.visible = false); _gtaoRender(...a); hid.forEach(o => o.visible = true); };
 window.renderAt = t => { setState(t); hideCollapsed(); uiAt(t); composer.render(); };
 // overlay mode: only the timer, transparent page (for the last 2 s over the zuum. closing)
-window.overlayAt = t => { document.body.classList.add('ovl'); timerAt(t); const k = t - 58; timerEl.style.top = '110px'; timerEl.style.transform = `translateX(-50%) scale(${(.62 * (k < .2 ? back(k / .2) : 1) * (60 - t < .25 ? 1 + .25 * Math.exp(-(t - 59.75) * 12) : 1)).toFixed(3)})`; };
+window.overlayAt = t => { document.body.classList.add('ovl'); document.documentElement.style.background = 'transparent'; timerAt(t); const k = t - 58; timerEl.style.top = '110px'; timerEl.style.transform = `translateX(-50%) scale(${(.62 * (k < .2 ? back(k / .2) : 1) * (60 - t < .25 ? 1 + .25 * Math.exp(-(t - 59.75) * 12) : 1)).toFixed(3)})`; };
 window.DURATION = DUR;
 await document.fonts.load('900 100px Inter');
 window.renderAt(0);
